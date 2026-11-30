@@ -648,6 +648,17 @@ tags: [knowledge, sources, discovery]
   - REF-263 MigrationBench: Repository-Level Code Migration Benchmark from Java 8 <https://arxiv.org/abs/2505.09569>（`reference`）
   - REF-264 How is Google using AI for internal code migrations? <https://arxiv.org/abs/2501.06972>（`reference`）
 
+### ART-065 ルールを増やすな、検証を自動化しろ
+
+- 共有した URL: <https://zenn.dev/karamage/articles/506ee10c5fdc59>
+- 見つけて使った資料:
+  - REF-249 ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases <https://arxiv.org/abs/2510.20270>（`reference`）
+  - REF-265 All Code Is Slop (Except Mine) <https://ai.engineer/code/2026/talks/lauren-tan>（`reference`）
+  - REF-266 How the Claude Code team thinks about verification <https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/>（`reference`）
+  - REF-267 Prompt Design at Scale: How Format, Instruction Count, and Context Length Shape Instruction Adherence and Hallucination in Large Language Models <https://arxiv.org/abs/2607.19257>（`reference`）
+  - REF-268 Lost in Context Compaction: When LLM Systems Drop Side Constraints <https://arxiv.org/abs/2608.11242>（`reference`）
+  - REF-269 Rethinking Verification in Agent Harnesses <https://arxiv.org/abs/2610.34577>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>

@@ -3036,9 +3036,9 @@ sources:
     topics: [verification, reward_hacking, benchmark, evaluation, ci_gate]
     status: reference
     intake: found
-    found_via: [ART-061, ART-064]
+    found_via: [ART-061, ART-064, ART-065]
     use_when: "テストを合格条件の門にすると決める前に、テスト自体を書き換える経路がどれだけ使われるかを確かめる時"
-    derived: [foundation/incremental-feature-drift/README.md, foundation/rewrite-equivalence/README.md, knowledge/reading-guide.md]
+    derived: [foundation/incremental-feature-drift/README.md, foundation/review-design/README.md, foundation/rewrite-equivalence/README.md, knowledge/reading-guide.md]
   - id: REF-250
     title: "CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion"
     url: https://arxiv.org/abs/2310.11248
@@ -3216,3 +3216,62 @@ sources:
     found_via: [ART-064]
     use_when: "大規模な移行をモデルに書かせる運用で、着地の前に何（自動検査・人のレビュー）が置かれているかを確かめる時"
     derived: [foundation/rewrite-equivalence/README.md, knowledge/reading-guide.md]
+  - id: ART-065
+    title: ルールを増やすな、検証を自動化しろ
+    url: https://zenn.dev/karamage/articles/506ee10c5fdc59
+    published_at: 2026-11-28
+    topics: [agent_instructions, verification, hooks, static_analysis, guardrails]
+    status: reference
+    intake: shared
+    use_when: "同じ違反が繰り返されて指示ファイルに禁止を書き足そうとした時の入口（順序の根拠と数値は一次情報で確かめる）"
+    derived: [foundation/instruction-upkeep/README.md, knowledge/reading-guide.md]
+  - id: REF-265
+    title: All Code Is Slop (Except Mine)
+    url: https://ai.engineer/code/2026/talks/lauren-tan
+    published_at: 2026-11-11
+    topics: [agent_instructions, verification, static_analysis, api_design, guardrails]
+    status: reference
+    intake: found
+    found_via: [ART-065]
+    use_when: "制約をどの層に置くかの順序（設計・静的解析 → 検証 → 文章の規則 → 人）を一次の出所で確かめる時"
+    derived: [foundation/instruction-upkeep/README.md, knowledge/reading-guide.md]
+  - id: REF-266
+    title: How the Claude Code team thinks about verification
+    url: https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/
+    published_at: 2026-11-16
+    topics: [verification, code_review, testing, quality_gates, coding_agents]
+    status: reference
+    intake: found
+    found_via: [ART-065]
+    use_when: "検査を合格条件にする時に、規約の正本をどこから読ませるか・何周で人を呼ぶかを決める時"
+    derived: [foundation/review-design/README.md, knowledge/reading-guide.md]
+  - id: REF-267
+    title: "Prompt Design at Scale: How Format, Instruction Count, and Context Length Shape Instruction Adherence and Hallucination in Large Language Models"
+    url: https://arxiv.org/abs/2607.19257
+    published_at: 2026-07-21
+    topics: [agent_instructions, instruction_following, evaluation, context_window]
+    status: reference
+    intake: found
+    found_via: [ART-065]
+    use_when: "指示を 1 行足す判断の前に、遵守が落ちる単位が長さではなく規則の個数であることを確かめる時"
+    derived: [foundation/instruction-upkeep/README.md, knowledge/reading-guide.md]
+  - id: REF-268
+    title: "Lost in Context Compaction: When LLM Systems Drop Side Constraints"
+    url: https://arxiv.org/abs/2608.11242
+    published_at: 2026-07-31
+    topics: [agent_instructions, context_window, evaluation, guardrails, tool_use]
+    status: reference
+    intake: found
+    found_via: [ART-065]
+    use_when: "長い session をまたいで効かせたい禁止事項の置き場所を決める時、要約で制約が落ちる量を確かめる時"
+    derived: [foundation/instruction-upkeep/README.md, knowledge/reading-guide.md]
+  - id: REF-269
+    title: Rethinking Verification in Agent Harnesses
+    url: https://arxiv.org/abs/2610.34577
+    published_at: 2026-10-25
+    topics: [verification, evaluation, coding_agents, code_review, cost]
+    status: reference
+    intake: found
+    found_via: [ART-065]
+    use_when: "検証を指示・実行時の注意・完了時の門・独立した批評役のどこに置くかを、改善幅と費用で比べる時"
+    derived: [foundation/instruction-upkeep/README.md, foundation/review-design/README.md, knowledge/reading-guide.md]
