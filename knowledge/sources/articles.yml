@@ -2751,9 +2751,9 @@ sources:
     topics: [cost, context, caching, claude_code, measurement]
     status: reference
     intake: found
-    found_via: [ART-056]
-    use_when: "毎回読ませている共通部分を削る判断の前に、繰り返し部分が実際どの単価で課金されるかを確かめる時"
-    derived: [foundation/memory-upkeep/README.md, knowledge/reading-guide.md]
+    found_via: [ART-056, ART-066]
+    use_when: "毎回読ませている共通部分を削る判断の前に、繰り返し部分が実際どの単価で課金されるかを確かめる時。短命なプロセスを何度も起動する形や、並列に投げる形でキャッシュが効くかを確かめる時"
+    derived: [foundation/cross-vendor-agent-cli/README.md, foundation/memory-upkeep/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
   - id: REF-226
     title: "We Are What We Repeatedly Do: Improving Long Context Instruction Following"
     url: https://aclanthology.org/2026.findings-eacl.254/
@@ -3085,9 +3085,9 @@ sources:
     topics: [agent_orchestration, subagents, evaluation, cost, agent_design]
     status: reference
     intake: found
-    found_via: [ART-062]
+    found_via: [ART-062, ART-066]
     use_when: "分けた構成が単一の構成を上回る条件と、その構成が払うトークンの桁を確かめる時"
-    derived: [foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+    derived: [foundation/cross-vendor-agent-cli/README.md, foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
   - id: REF-254
     title: Don't Build Multi-Agents
     url: https://cognition.com/blog/dont-build-multi-agents
@@ -3275,3 +3275,72 @@ sources:
     found_via: [ART-065]
     use_when: "検証を指示・実行時の注意・完了時の門・独立した批評役のどこに置くかを、改善幅と費用で比べる時"
     derived: [foundation/instruction-upkeep/README.md, foundation/review-design/README.md, knowledge/reading-guide.md]
+  - id: ART-066
+    title: Gemini NeonをClaude CodeとCodexに連携させる「/swarm」の設計
+    url: https://zenn.dev/dragon1208/articles/4d0060614d114a
+    published_at: 2026-11-26
+    topics: [agent_orchestration, subagents, cross_vendor, cost, coding_agents]
+    status: reference
+    intake: shared
+    use_when: "別ベンダのエージェント CLI をワーカーとして並列に呼ぶ構成を考えた時の入口（規約・固定費・枠は一次情報で確かめる）"
+    derived: [foundation/cross-vendor-agent-cli/README.md, knowledge/reading-guide.md]
+  - id: REF-270
+    title: FAQ — Antigravity docs
+    url: https://antigravity.google/docs/faq
+    published_at: null
+    topics: [terms_of_service, cli, automation, cross_vendor, antigravity]
+    status: reference
+    intake: found
+    found_via: [ART-066]
+    use_when: "公式 CLI を別ベンダのエージェントの内側から起動してよいか、提供元自身の線引きを確かめる時"
+    derived: [foundation/cross-vendor-agent-cli/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+  - id: REF-271
+    title: Can a local AI coordinator launch the official Antigravity CLI with subscription sign-in?
+    url: https://discuss.ai.google.dev/t/can-a-local-ai-coordinator-launch-the-official-antigravity-cli-with-subscription-sign-in/186246
+    published_at: 2026-10-01
+    topics: [terms_of_service, cli, automation, quota, cross_vendor]
+    status: reference
+    intake: found
+    found_via: [ART-066]
+    use_when: "子プロセス起動が許される条件と、除外される形（共有・無人の高頻度ループ・多数の並行プロセス）を確かめる時"
+    derived: [foundation/cross-vendor-agent-cli/README.md, foundation/heavy-read-delegation/README.md, knowledge/reading-guide.md]
+  - id: REF-272
+    title: Is invoking the official agy CLI from a local AI coding assistant allowed on an individual Google AI account?
+    url: https://discuss.ai.google.dev/t/is-invoking-the-official-agy-cli-from-a-local-ai-coding-assistant-allowed-on-an-individual-google-ai-account/185992
+    published_at: 2026-09-29
+    topics: [terms_of_service, cli, automation, quota, cross_vendor]
+    status: reference
+    intake: found
+    found_via: [ART-066]
+    use_when: "個人のサインインで別の道具から公式 CLI を呼ぶ形について、提供元の回答の最初の版を確かめる時"
+    derived: [foundation/cross-vendor-agent-cli/README.md, knowledge/reading-guide.md]
+  - id: REF-273
+    title: "Headless agy -p vs. interactive CLI quota consumption and cold-cache impact on Google AI Ultra"
+    url: https://github.com/google-antigravity/antigravity-cli/issues/1411
+    published_at: 2026-11-04
+    topics: [cost, quota, caching, cli, measurement]
+    status: reference
+    intake: found
+    found_via: [ART-066]
+    use_when: "子プロセスを毎回起動する形の固定費と、会話を使い回す以外に減らす手があるかを確かめる時"
+    derived: [foundation/cross-vendor-agent-cli/README.md, foundation/heavy-read-delegation/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+  - id: REF-274
+    title: CLI commands — Antigravity CLI
+    url: https://antigravity.google/docs/cli/reference/
+    published_at: null
+    topics: [cli, automation, session_reuse, antigravity]
+    status: reference
+    intake: found
+    found_via: [ART-066]
+    use_when: "会話を使い回す指定（継続・会話 ID）と print モードの既定の待ち方を、公式の記述で確かめる時"
+    derived: [foundation/cross-vendor-agent-cli/README.md, knowledge/reading-guide.md]
+  - id: REF-275
+    title: Introducing Gemini 4 Neon
+    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+    published_at: 2026-11-18
+    topics: [models, model_tiers, context_window, pricing]
+    status: reference
+    intake: found
+    found_via: [ART-066]
+    use_when: "ワーカーに割り当てるモデルが本当に下位の段かを、提供元の位置付けと提供条件で確かめる時"
+    derived: [foundation/cross-vendor-agent-cli/README.md, knowledge/reading-guide.md]
