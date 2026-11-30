@@ -659,6 +659,19 @@ tags: [knowledge, sources, discovery]
   - REF-268 Lost in Context Compaction: When LLM Systems Drop Side Constraints <https://arxiv.org/abs/2608.11242>（`reference`）
   - REF-269 Rethinking Verification in Agent Harnesses <https://arxiv.org/abs/2610.34577>（`reference`）
 
+### ART-066 Gemini NeonをClaude CodeとCodexに連携させる「/swarm」の設計
+
+- 共有した URL: <https://zenn.dev/dragon1208/articles/4d0060614d114a>
+- 見つけて使った資料:
+  - REF-225 Prompt caching (Claude Docs) <https://platform.claude.com/docs/en/build-with-claude/prompt-caching>（`reference`）
+  - REF-253 How we built our multi-agent research system <https://www.anthropic.com/research/multi-agent-research-system>（`reference`）
+  - REF-270 FAQ — Antigravity docs <https://antigravity.google/docs/faq>（`reference`）
+  - REF-271 Can a local AI coordinator launch the official Antigravity CLI with subscription sign-in? <https://discuss.ai.google.dev/t/can-a-local-ai-coordinator-launch-the-official-antigravity-cli-with-subscription-sign-in/186246>（`reference`）
+  - REF-272 Is invoking the official agy CLI from a local AI coding assistant allowed on an individual Google AI account? <https://discuss.ai.google.dev/t/is-invoking-the-official-agy-cli-from-a-local-ai-coding-assistant-allowed-on-an-individual-google-ai-account/185992>（`reference`）
+  - REF-273 Headless agy -p vs. interactive CLI quota consumption and cold-cache impact on Google AI Ultra <https://github.com/google-antigravity/antigravity-cli/issues/1411>（`reference`）
+  - REF-274 CLI commands — Antigravity CLI <https://antigravity.google/docs/cli/reference/>（`reference`）
+  - REF-275 Introducing Gemini 4 Neon <https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>
