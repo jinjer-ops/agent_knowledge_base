@@ -3344,3 +3344,52 @@ sources:
     found_via: [ART-066]
     use_when: "ワーカーに割り当てるモデルが本当に下位の段かを、提供元の位置付けと提供条件で確かめる時"
     derived: [foundation/cross-vendor-agent-cli/README.md, knowledge/reading-guide.md]
+  - id: ART-067
+    title: 富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」
+    url: https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/
+    published_at: 2026-12-04
+    topics: [models, benchmarks, evaluation, model_selection, open_weight_models]
+    status: reference
+    intake: shared
+    use_when: "新しいモデルの発表を見て乗り換えを考え始めた時の入口（比較の条件と提供形態は一次情報で確かめる）"
+    derived: [foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
+  - id: REF-276
+    title: 計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化（富士通プレスリリース / PR TIMES 配信）
+    url: https://prtimes.jp/main/html/rd/p/000000647.000093942.html
+    published_at: 2026-12-04
+    topics: [models, benchmarks, evaluation, open_weight_models, sovereign_ai]
+    status: reference
+    intake: found
+    found_via: [ART-067]
+    use_when: "発表された比較の数字について、誰が測ったか・どの指標か・速度と性能が同じ対象かを注釈まで確かめる時"
+    derived: [foundation/broken-baseline-gains/README.md, foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
+  - id: REF-277
+    title: Gemma 4 Technical Report
+    url: https://arxiv.org/abs/2607.02770
+    published_at: 2026-06-19
+    topics: [models, benchmarks, evaluation, open_weight_models, model_selection]
+    status: reference
+    intake: found
+    found_via: [ART-067]
+    use_when: "比較対象にされたモデルの公表値と、その値がどの構成（指示チューニング済み・思考モード）で得られたかを確かめる時"
+    derived: [foundation/broken-baseline-gains/README.md, foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
+  - id: REF-278
+    title: Lessons from the Trenches on Reproducible Evaluation of Language Models
+    url: https://arxiv.org/abs/2405.14782
+    published_at: 2024-05-23
+    topics: [evaluation, benchmarks, reproducibility, measurement, model_selection]
+    status: reference
+    intake: found
+    found_via: [ART-067]
+    use_when: "別々の実装・別々の出所のベンチマーク値を並べてよいかを判断する時、自分で測り直す根拠が要る時"
+    derived: [foundation/broken-baseline-gains/README.md, foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
+  - id: REF-279
+    title: Qwen4-35B-A3B (Hugging Face model card)
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    published_at: 2026-12-04
+    topics: [models, open_weight_models, licensing, local_models, model_selection]
+    status: reference
+    intake: found
+    found_via: [ART-067]
+    use_when: "発表された性能を自分で測り直せるか（重みの配布・ライセンス・実行基盤）を、同規模の選択肢と比べて確かめる時"
+    derived: [foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
