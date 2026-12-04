@@ -393,6 +393,15 @@ SECRET_IDS = {rid for rid, _, _ in SECRET_RULES}
 WORDING_IDS = {rid for rid, _, _, _ in CONV_RULES}
 
 TEXT_DOC = re.compile(r"\.(?:md|markdown|txt|rst|adoc)$", re.I)
+# npm の lockfile（npm が登録簿から写して作るファイル）の "deprecated" の行（CONVENTIONS の恒久例外 5）。
+# 登録簿は、古い版に保守者の連絡先を含む deprecated の文を付けることがあり、npm はそれを lockfile へそのまま写す。
+# 第三者が公開している連絡先で、リポジトリの人を指さない。外すのはこの行のメールアドレスの規則（P01）だけで、
+# ほかの行の P01・秘密情報・実在パス・著者名との一致（P04）は続ける。
+# 名前と行の形は npm のファイルの形式で決まり、組織の判断ではないので、設定でなくここに置く（config/POLICY.md）。
+# 参考：gitleaks の既定の設定（config/gitleaks.toml の global allow lists）は、これらのファイルを全部の規則から外している。
+LOCKFILE_PATHS = re.compile(r"(?:^|/)(?:package-lock|npm-shrinkwrap)\.json$")
+LOCKFILE_EXEMPT_LINE = re.compile(r'^\s*"deprecated":\s*"')
+LOCKFILE_EXEMPT_IDS = {"P01"}
 SKIP_CONTENT = re.compile(r"\.(?:png|jpe?g|gif|svg|ico|pdf|zip|gz|xlsx|xls|pptx|docx|parquet|db|sqlite3?|woff2?|ttf|eot|mp4|jar|class|pyc)$", re.I)
 
 
@@ -562,6 +571,7 @@ def check_content(path, blob, findings, authors, policy, placeholder, wording_li
     # 会話文脈（C01）だけを外す。秘密情報・個人情報・実在パスの検査は継続する。
     brief_prefixes = tuple(policy.get("conversational_rule_exempt_paths") or ())
     is_brief = bool(brief_prefixes) and path.startswith(brief_prefixes)
+    is_lockfile = bool(LOCKFILE_PATHS.search(path))
     suppressed = 0
     # 行番号を差分と突き合わせるときは、git と同じ数え方で行に分ける
     lines = text.splitlines() if wording_lines is None else _git_lines(text)
@@ -575,6 +585,8 @@ def check_content(path, blob, findings, authors, policy, placeholder, wording_li
             if rid == "C09" and is_ai_doc:
                 continue
             if rid == "C01" and is_brief:
+                continue
+            if rid in LOCKFILE_EXEMPT_IDS and is_lockfile and LOCKFILE_EXEMPT_LINE.match(line):
                 continue
             m = first_finding_match(rid, pat, line, policy.get("_terms") or {})
             if not m:

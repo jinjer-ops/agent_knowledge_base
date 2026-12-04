@@ -712,6 +712,59 @@ class PreflightBoundaryTest(unittest.TestCase):
                 self.assertEqual(p.returncode, 2, "不正な allowed_terms で検査を続行した")
                 self.assertIn("allowed_terms", p.stderr.decode("utf-8", "replace"))
 
+    # --- npm の lockfile の "deprecated" の行だけ P01 を外す（CONVENTIONS の恒久例外 5） ---
+    def _third_party_contact(self) -> str:
+        """第三者の連絡先の形の合成のアドレス（example.com は P01 の対象外なので、別のドメインを実行時に組み立てる）。"""
+        return "maintainer" + chr(64) + "pkg-registry-sample.dev"
+
+    def _lock_entry(self, deprecated: str, extra: str = "") -> str:
+        """npm が書く形（2 字下げの JSON）の lockfile。deprecated は 6 行目、extra はその後に続く。"""
+        return ('{\n  "packages": {\n    "node_modules/x": {\n      "version": "7.2.3",\n'
+                '      "integrity": "sha512-0",\n      "deprecated": "%s"%s\n    }\n  }\n}\n' % (deprecated, extra))
+
+    def test_lockfile_deprecated_line_passes_p01(self):
+        """package-lock.json の deprecated の文にある保守者の連絡先は、P01 で止めない。"""
+        for rel in ("package-lock.json", "app/npm-shrinkwrap.json"):
+            with self.subTest(rel=rel):
+                self.repo.write(rel, self._lock_entry("Old versions. Contact %s" % self._third_party_contact()))
+                self.repo.stage(rel)
+                code, data = self.repo.run()
+                self.assertNotIn("P01", rules(data, "BLOCK"), "deprecated の行で止まった: %s" % data["findings"])
+                self.assertEqual(code, 0, data["findings"])
+                self.repo.git("rm", "-q", "--cached", "--", rel)
+
+    def test_lockfile_other_lines_still_block(self):
+        """lockfile でも、deprecated 以外の行のアドレス・秘密情報・実在パスは止める。"""
+        extra = ',\n      "author": "%s",\n      "key": "%s",\n      "path": "%s"' % (
+            self._third_party_contact(), synthetic_access_key(), windows_user_path("alice"))
+        self.repo.write("package-lock.json", self._lock_entry("Contact %s" % self._third_party_contact(), extra))
+        self.repo.stage("package-lock.json")
+        code, data = self.repo.run()
+        blocked = rules(data, "BLOCK")
+        for rid in ("P01", "S02", "L01"):
+            self.assertIn(rid, blocked, data["findings"])
+        p01_lines = [f["line"] for f in data["findings"] if f["rule"] == "P01"]
+        self.assertEqual(p01_lines, [7], "P01 は author の行（7 行目）だけに出る: %s" % data["findings"])
+        self.assertEqual(code, 1)
+
+    def test_lockfile_still_checks_author_names(self):
+        """deprecated の行でも、著者名との一致（P04）は止める。"""
+        self.repo.write("package-lock.json", self._lock_entry("Ask %s" % SYNTHETIC_AUTHOR))
+        self.repo.stage("package-lock.json")
+        code, data = self.repo.run()
+        self.assertIn("P04", rules(data, "BLOCK"), data["findings"])
+        self.assertEqual(code, 1)
+
+    def test_email_outside_npm_lockfiles_still_blocks(self):
+        """npm の lockfile の決まった名前でなければ、deprecated の行でも P01 で止める。"""
+        for rel in ("yarn.lock", "docs/package-lock.json.md", "package-lock.json.bak", "notes/package-lock.txt"):
+            with self.subTest(rel=rel):
+                self.repo.write(rel, self._lock_entry("Contact %s" % self._third_party_contact()))
+                self.repo.stage(rel)
+                code, data = self.repo.run()
+                self.assertIn("P01", rules(data, "BLOCK"), "%s で P01 が素通りした" % rel)
+                self.repo.git("rm", "-q", "--cached", "--", rel)
+
     def test_shared_policy_declares_no_allowed_terms(self):
         """語そのものは組織の設定に置く。公開の既定値には置かない。"""
         declared = load_policy().get("allowed_terms") or []

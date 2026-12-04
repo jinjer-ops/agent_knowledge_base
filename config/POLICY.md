@@ -4,7 +4,7 @@ title: 公開前検査の組織固有設定 — 何を許容し、何を許容�
 type: policy-implementation
 status: active
 created_at: 2026-09-02
-updated_at: 2026-11-12
+updated_at: 2026-12-04
 owners: [knowledge-stewards]
 related:
   - ../README.md
@@ -84,6 +84,19 @@ tags: [preflight, policy, allowlist, fixtures]
 - 外すのは、助詞を除いた一致が `term` と同じときだけである。許した語を含む長い名前と、同じ行の別の人への言及は、引き続き検出する。
 - 境界は `test_allowed_term_passes_only_where_policy_lists_it`・`test_allowed_term_does_not_cover_names_around_it`・
   `test_allowed_term_entries_are_validated`・`test_shared_policy_declares_no_allowed_terms` が確認する。
+
+## 設定に置かない例外：npm の lockfile の deprecated の行（P01 だけ）
+
+npm の登録簿は、古い版に保守者の連絡先を含む deprecated の文を付けることがあり、npm はそれを `package-lock.json` へ
+そのまま写す。lockfile は同じ版を組み立て直すのに要り、手で書き換えられない。
+
+- 外すのは、`package-lock.json`・`npm-shrinkwrap.json` の `"deprecated":` で始まる行の、メールアドレスの規則（`P01`）だけ。
+  ほかの行の `P01`、秘密情報、実在パス、著者名との一致（`P04`）は、lockfile でも検出する。
+- **設定でなく `preflight.py`（`LOCKFILE_PATHS`・`LOCKFILE_EXEMPT_LINE`）に置く。** 名前と行の形は npm のファイルの形式で
+  決まり、組織ごとの判断ではないため（絵や圧縮のファイルを本文の検査から外す `SKIP_CONTENT` と同じ扱い）。
+- ほかの lockfile（`yarn.lock`・`poetry.lock` など）は対象にしない。実例が出たら、規約の表に足してから広げる。
+- 境界は `test_lockfile_deprecated_line_passes_p01`・`test_lockfile_other_lines_still_block`・
+  `test_lockfile_still_checks_author_names`・`test_email_outside_npm_lockfiles_still_blocks` が確認する。
 
 ## 変更するときの順序
 
