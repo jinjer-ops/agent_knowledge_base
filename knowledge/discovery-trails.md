@@ -672,6 +672,15 @@ tags: [knowledge, sources, discovery]
   - REF-274 CLI commands — Antigravity CLI <https://antigravity.google/docs/cli/reference/>（`reference`）
   - REF-275 Introducing Gemini 4 Neon <https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/>（`reference`）
 
+### ART-067 富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」
+
+- 共有した URL: <https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/>
+- 見つけて使った資料:
+  - REF-276 計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化（富士通プレスリリース / PR TIMES 配信） <https://prtimes.jp/main/html/rd/p/000000647.000093942.html>（`reference`）
+  - REF-277 Gemma 4 Technical Report <https://arxiv.org/abs/2607.02770>（`reference`）
+  - REF-278 Lessons from the Trenches on Reproducible Evaluation of Language Models <https://arxiv.org/abs/2405.14782>（`reference`）
+  - REF-279 Qwen4-35B-A3B (Hugging Face model card) <https://huggingface.co/Qwen/Qwen4-35B-A3B>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>
