@@ -1357,9 +1357,9 @@ sources:
     topics: [local_models, quantization, model_selection, benchmarks]
     status: reference
     intake: found
-    found_via: [ART-005]
+    found_via: [ART-005, ART-068]
     use_when: "手元の容量に収めるとき、小さいモデルを選ぶか大きいモデルを圧縮するかを測定から決める時"
-    derived: [foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
+    derived: [foundation/local-stack-refresh/README.md, foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
   - id: REF-101
     title: "The Power of Noise: Redefining Retrieval for RAG Systems"
     url: https://arxiv.org/abs/2401.14887
@@ -3393,3 +3393,52 @@ sources:
     found_via: [ART-067]
     use_when: "発表された性能を自分で測り直せるか（重みの配布・ライセンス・実行基盤）を、同規模の選択肢と比べて確かめる時"
     derived: [foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
+  - id: ART-068
+    title: 国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル
+    url: https://pc.watch.impress.co.jp/docs/news/2162361.html
+    published_at: 2026-12-07
+    topics: [local_models, open_weight_models, inference_runtime, speculative_decoding, latency]
+    status: reference
+    intake: shared
+    use_when: "自分で動かすモデルを本体を替えずに速くする手が出たとき、それがどの層の話かを掴む入口が要る時"
+    derived: [foundation/local-stack-refresh/README.md, knowledge/reading-guide.md]
+  - id: REF-280
+    title: llm-jp-4.1-33b-thinking-eagle3 (Hugging Face model card)
+    url: https://huggingface.co/llm-jp/llm-jp-4.1-33b-thinking-eagle3
+    published_at: 2026-12-04
+    topics: [local_models, open_weight_models, speculative_decoding, inference_runtime, measurement]
+    status: reference
+    intake: found
+    found_via: [ART-068]
+    use_when: "公表された高速化の倍率が、どの機械・どの版・どの同時実行数で測られた値かを確かめる時"
+    derived: [foundation/local-stack-refresh/README.md, foundation/model-tier-selection/README.md, knowledge/reading-guide.md]
+  - id: REF-281
+    title: Fast Inference from Transformers via Speculative Decoding
+    url: https://arxiv.org/abs/2211.17192
+    published_at: 2022-11-30
+    topics: [speculative_decoding, inference_runtime, latency, evaluation]
+    status: reference
+    intake: found
+    found_via: [ART-068]
+    use_when: "本体を替えずに速くする方式を入れるとき、出力の分布が保たれるという主張の出どころを確かめる時"
+    derived: [foundation/local-stack-refresh/README.md, knowledge/reading-guide.md]
+  - id: REF-282
+    title: Speculative Decoding (vLLM documentation)
+    url: https://docs.vllm.ai/en/latest/features/speculative_decoding/
+    published_at: null
+    topics: [speculative_decoding, inference_runtime, local_models, latency, measurement]
+    status: reference
+    intake: found
+    found_via: [ART-068]
+    use_when: "選んだ方式が出力の分布を保存する側かを確かめる時、どの負荷帯でゲインが出るかを実装側の記述で確かめる時"
+    derived: [foundation/local-stack-refresh/README.md, knowledge/reading-guide.md]
+  - id: REF-283
+    title: "Introducing SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding"
+    url: https://huggingface.co/blog/nvidia/speed-bench
+    published_at: 2026-03-19
+    topics: [speculative_decoding, benchmarks, evaluation, measurement, inference_runtime]
+    status: reference
+    intake: found
+    found_via: [ART-068]
+    use_when: "高速化の倍率が扱う内容や体制でどれだけ動くかを確かめる時、1倍を割る場合があることの根拠が要る時"
+    derived: [foundation/local-stack-refresh/README.md, knowledge/reading-guide.md]

@@ -4,7 +4,7 @@ title: Deciding what has to run locally when material must not leave
 type: foundation-guide
 status: draft
 created_at: 2026-10-07
-updated_at: 2026-10-31
+updated_at: 2026-12-07
 owners: [knowledge-stewards]
 source_ids: [ART-005, ART-009, REF-083, REF-084, REF-099, REF-103, REF-104, REF-105, REF-106, REF-107, REF-245, REF-246]
 tags: [data-boundary, local-models, rag, embeddings, privacy, security, context]
@@ -29,6 +29,7 @@ tags: [data-boundary, local-models, rag, embeddings, privacy, security, context]
 | [../heavy-read-delegation/](../heavy-read-delegation/) | 費用 | 1 回ごとの重い読み取りをどこへ逃がすか |
 | [../review-design/](../review-design/) | 費用・品質 | 判断そのものを別のモデルへ回してよいか |
 | [../retrieval-structure-decision/](../retrieval-structure-decision/) | 構成 | 事前に索引を作るか、その場で探すか |
+| [../local-stack-refresh/](../local-stack-refresh/) | 速度 | 速くなるという話が、どの層の話か |
 | ここ | **制約** | **置き場所が、選ぶ前から決まっているか** |
 
 ## まず、「外へ出さない」を手元で動かすことと同じにしない
@@ -87,6 +88,10 @@ tags: [data-boundary, local-models, rag, embeddings, privacy, security, context]
 
 生成を手元へ置くと決めた場合、選ぶ軸は段ではなく「容量に収まる範囲でどこまで圧縮するか」に
 変わります。測定にもとづく整理は [../model-tier-selection/](../model-tier-selection/) にあります。
+
+置いた後に**遅いと感じた**ときは、容量の話に戻る前に
+[../local-stack-refresh/](../local-stack-refresh/) を見ます。本体を替えずに生成を速める層が
+別にあり、そちらは品質の測り直しが要らない場合があります。
 
 ### 資料が文字でないなら、表の手前にもう 1 つ部品がある
 
