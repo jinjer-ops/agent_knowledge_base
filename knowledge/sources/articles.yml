@@ -3442,3 +3442,72 @@ sources:
     found_via: [ART-068]
     use_when: "高速化の倍率が扱う内容や体制でどれだけ動くかを確かめる時、1倍を割る場合があることの根拠が要る時"
     derived: [foundation/local-stack-refresh/README.md, knowledge/reading-guide.md]
+  - id: ART-069
+    title: 1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳
+    url: https://gigazine.net/news/20261206-lyra-326m/
+    published_at: 2026-12-06
+    topics: [local_models, open_weight_models, model_training, scaling_laws, licensing]
+    status: reference
+    intake: shared
+    use_when: "家庭用の機材1台でモデルを自分で学習させる話を見て、自分の用途の候補にするか考え始めた時の入口"
+    derived: [foundation/small-model-build-or-adopt/README.md, knowledge/reading-guide.md]
+  - id: REF-284
+    title: Lyra (luka0x12/Lyra)
+    url: https://github.com/luka0x12/Lyra
+    published_at: null
+    topics: [local_models, open_weight_models, model_training, licensing, evaluation]
+    status: reference
+    intake: found
+    found_via: [ART-069]
+    use_when: "公開物の学習トークン数・評価の有無・ライセンスの内訳を一次情報で確かめる時"
+    derived: [foundation/model-tier-selection/README.md, foundation/small-model-build-or-adopt/README.md, knowledge/reading-guide.md]
+  - id: REF-285
+    title: SmolLM2-360M (Hugging Face model card)
+    url: https://huggingface.co/HuggingFaceTB/SmolLM2-360M
+    published_at: null
+    topics: [local_models, open_weight_models, model_training, benchmarks, licensing]
+    status: reference
+    intake: found
+    found_via: [ART-069]
+    use_when: "同じ規模で既に在る公開モデルの学習トークン数・ライセンス・公表された評価を、作る前に並べる時"
+    derived: [foundation/model-tier-selection/README.md, foundation/small-model-build-or-adopt/README.md, knowledge/reading-guide.md]
+  - id: REF-286
+    title: "SmolLM2: When Smol Goes Big -- Data-Centric Training of a Small Language Model"
+    url: https://arxiv.org/abs/2502.02737
+    published_at: 2025-02-04
+    topics: [model_training, scaling_laws, open_weight_models, datasets]
+    status: reference
+    intake: found
+    found_via: [ART-069]
+    use_when: "小型モデルが計算最適をはるかに超えて学習されていることを、提供元自身の記述で確かめる時"
+    derived: [foundation/small-model-build-or-adopt/README.md, knowledge/reading-guide.md]
+  - id: REF-287
+    title: Training Compute-Optimal Large Language Models
+    url: https://arxiv.org/abs/2203.15556
+    published_at: 2022-03-29
+    topics: [scaling_laws, model_training, evaluation]
+    status: reference
+    intake: found
+    found_via: [ART-069]
+    use_when: "パラメータ数と学習トークン数の配分が計算予算に対して妥当かを、公開物の数字から見積もる時"
+    derived: [foundation/small-model-build-or-adopt/README.md, knowledge/reading-guide.md]
+  - id: REF-288
+    title: "Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws"
+    url: https://arxiv.org/abs/2401.00448
+    published_at: 2023-12-31
+    topics: [scaling_laws, model_training, cost, evaluation]
+    status: reference
+    intake: found
+    found_via: [ART-069]
+    use_when: "計算最適が「その大きさでの最善」ではないことの根拠が要る時、超過学習が選ばれる理由を確かめる時"
+    derived: [foundation/small-model-build-or-adopt/README.md, knowledge/reading-guide.md]
+  - id: REF-289
+    title: "TinyStories: How Small Can Language Models Be and Still Speak Coherent English?"
+    url: https://arxiv.org/abs/2305.07759
+    published_at: 2023-05-12
+    topics: [model_training, local_models, evaluation, datasets]
+    status: reference
+    intake: found
+    found_via: [ART-069]
+    use_when: "自分で作る価値が残るのは領域を狭める側だ、という反対方向の根拠が要る時"
+    derived: [foundation/small-model-build-or-adopt/README.md, knowledge/reading-guide.md]

@@ -691,6 +691,17 @@ tags: [knowledge, sources, discovery]
   - REF-282 Speculative Decoding (vLLM documentation) <https://docs.vllm.ai/en/latest/features/speculative_decoding/>（`reference`）
   - REF-283 Introducing SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding <https://huggingface.co/blog/nvidia/speed-bench>（`reference`）
 
+### ART-069 1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳
+
+- 共有した URL: <https://gigazine.net/news/20261206-lyra-326m/>
+- 見つけて使った資料:
+  - REF-284 Lyra (luka0x12/Lyra) <https://github.com/luka0x12/Lyra>（`reference`）
+  - REF-285 SmolLM2-360M (Hugging Face model card) <https://huggingface.co/HuggingFaceTB/SmolLM2-360M>（`reference`）
+  - REF-286 SmolLM2: When Smol Goes Big -- Data-Centric Training of a Small Language Model <https://arxiv.org/abs/2502.02737>（`reference`）
+  - REF-287 Training Compute-Optimal Large Language Models <https://arxiv.org/abs/2203.15556>（`reference`）
+  - REF-288 Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws <https://arxiv.org/abs/2401.00448>（`reference`）
+  - REF-289 TinyStories: How Small Can Language Models Be and Still Speak Coherent English? <https://arxiv.org/abs/2305.07759>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>
