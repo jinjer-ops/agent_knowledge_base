@@ -4,9 +4,9 @@ title: Reading guide for registered sources
 type: reading-guide
 status: active
 created_at: 2026-09-02
-updated_at: 2026-12-07
+updated_at: 2026-12-08
 owners: [knowledge-stewards]
-source_ids: [ART-001, ART-002, ART-003, ART-004, ART-005, ART-006, ART-007, ART-008, ART-009, ART-010, ART-011, ART-012, ART-013, ART-014, ART-015, ART-016, ART-017, ART-018, ART-019, ART-020, ART-021, ART-022, ART-023, ART-024, ART-025, ART-026, ART-027, ART-028, ART-029, ART-030, REF-001, REF-002, REF-003, REF-004, REF-005, REF-006, REF-007, REF-008, REF-009, REF-010, REF-011, REF-012, REF-013, REF-014, REF-015, REF-016, REF-017, REF-018, REF-019, REF-020, REF-021, REF-022, REF-023, REF-024, REF-025, REF-026, REF-027, REF-028, REF-029, REF-030, REF-031, REF-032, REF-033, REF-034, REF-035, REF-036, REF-037, REF-038, REF-039, REF-040, REF-041, REF-042, REF-043, REF-044, REF-045, REF-046, REF-047, REF-048, REF-049, REF-050, REF-051, REF-052, REF-053, REF-054, REF-055, REF-056, REF-057, ART-031, REF-058, ART-032, REF-059, REF-060, REF-061, REF-062, ART-033, REF-063, REF-064, REF-065, REF-066, ART-034, REF-067, REF-068, REF-069, ART-035, REF-070, REF-071, REF-072, REF-073, REF-074, REF-075, REF-076, REF-077, REF-078, ART-036, REF-079, REF-080, REF-081, REF-082, ART-037, REF-083, REF-084, REF-085, REF-086, ART-038, REF-087, REF-088, REF-089, REF-090, REF-091, ART-039, REF-092, REF-093, REF-094, REF-095, ART-040, REF-096, REF-097, REF-098, REF-099, REF-100, REF-101, REF-102, REF-103, REF-104, REF-105, REF-106, REF-107, ART-041, REF-108, REF-109, REF-110, REF-111, REF-112, ART-042, REF-113, REF-114, REF-115, REF-116, ART-043, REF-117, REF-118, REF-119, ART-044, REF-120, REF-121, REF-122, REF-123, REF-124, REF-125, REF-126, REF-127, REF-128, REF-129, REF-130, REF-131, REF-132, ART-045, REF-133, REF-134, REF-135, REF-136, REF-137, REF-138, REF-139, REF-140, REF-141, REF-142, REF-143, REF-144, REF-145, REF-146, REF-147, REF-148, REF-149, REF-150, REF-151, REF-152, REF-153, ART-046, REF-154, REF-155, REF-156, REF-157, REF-158, REF-159, REF-160, REF-161, ART-047, REF-162, REF-163, REF-164, REF-165, REF-166, REF-167, ART-048, REF-168, REF-169, REF-170, REF-171, REF-172, REF-173, REF-174, ART-049, REF-175, REF-176, REF-177, REF-178, REF-179, REF-180, REF-181, REF-182, REF-183, REF-184, REF-185, REF-186, REF-187, REF-188, REF-189, REF-190, REF-191, ART-050, REF-192, REF-193, REF-194, REF-195, REF-196, REF-197, ART-051, REF-198, REF-199, REF-200, REF-201, ART-052, REF-202, REF-203, REF-204, REF-205, REF-206, ART-053, REF-207, REF-208, REF-209, REF-210, REF-211, REF-212, REF-213, REF-214, ART-054, REF-215, REF-216, REF-217, REF-218, REF-219, ART-055, REF-220, REF-221, REF-222, REF-223, REF-224, ART-056, REF-225, REF-226, ART-057, REF-227, REF-228, REF-229, ART-058, REF-230, REF-231, REF-232, REF-233, ART-059, REF-234, REF-235, REF-236, REF-237, REF-238, REF-239, REF-240, ART-060, REF-241, REF-242, REF-243, REF-244, REF-245, REF-246, REF-247, ART-061, REF-248, REF-249, REF-250, REF-251, ART-062, REF-252, REF-253, REF-254, REF-255, ART-063, REF-256, REF-257, REF-258, REF-259, ART-064, REF-260, REF-261, REF-262, REF-263, REF-264, ART-065, REF-265, REF-266, REF-267, REF-268, REF-269, ART-066, REF-270, REF-271, REF-272, REF-273, REF-274, REF-275, ART-067, REF-276, REF-277, REF-278, REF-279, ART-068, REF-280, REF-281, REF-282, REF-283, ART-069, REF-284, REF-285, REF-286, REF-287, REF-288, REF-289]
+source_ids: [ART-001, ART-002, ART-003, ART-004, ART-005, ART-006, ART-007, ART-008, ART-009, ART-010, ART-011, ART-012, ART-013, ART-014, ART-015, ART-016, ART-017, ART-018, ART-019, ART-020, ART-021, ART-022, ART-023, ART-024, ART-025, ART-026, ART-027, ART-028, ART-029, ART-030, REF-001, REF-002, REF-003, REF-004, REF-005, REF-006, REF-007, REF-008, REF-009, REF-010, REF-011, REF-012, REF-013, REF-014, REF-015, REF-016, REF-017, REF-018, REF-019, REF-020, REF-021, REF-022, REF-023, REF-024, REF-025, REF-026, REF-027, REF-028, REF-029, REF-030, REF-031, REF-032, REF-033, REF-034, REF-035, REF-036, REF-037, REF-038, REF-039, REF-040, REF-041, REF-042, REF-043, REF-044, REF-045, REF-046, REF-047, REF-048, REF-049, REF-050, REF-051, REF-052, REF-053, REF-054, REF-055, REF-056, REF-057, ART-031, REF-058, ART-032, REF-059, REF-060, REF-061, REF-062, ART-033, REF-063, REF-064, REF-065, REF-066, ART-034, REF-067, REF-068, REF-069, ART-035, REF-070, REF-071, REF-072, REF-073, REF-074, REF-075, REF-076, REF-077, REF-078, ART-036, REF-079, REF-080, REF-081, REF-082, ART-037, REF-083, REF-084, REF-085, REF-086, ART-038, REF-087, REF-088, REF-089, REF-090, REF-091, ART-039, REF-092, REF-093, REF-094, REF-095, ART-040, REF-096, REF-097, REF-098, REF-099, REF-100, REF-101, REF-102, REF-103, REF-104, REF-105, REF-106, REF-107, ART-041, REF-108, REF-109, REF-110, REF-111, REF-112, ART-042, REF-113, REF-114, REF-115, REF-116, ART-043, REF-117, REF-118, REF-119, ART-044, REF-120, REF-121, REF-122, REF-123, REF-124, REF-125, REF-126, REF-127, REF-128, REF-129, REF-130, REF-131, REF-132, ART-045, REF-133, REF-134, REF-135, REF-136, REF-137, REF-138, REF-139, REF-140, REF-141, REF-142, REF-143, REF-144, REF-145, REF-146, REF-147, REF-148, REF-149, REF-150, REF-151, REF-152, REF-153, ART-046, REF-154, REF-155, REF-156, REF-157, REF-158, REF-159, REF-160, REF-161, ART-047, REF-162, REF-163, REF-164, REF-165, REF-166, REF-167, ART-048, REF-168, REF-169, REF-170, REF-171, REF-172, REF-173, REF-174, ART-049, REF-175, REF-176, REF-177, REF-178, REF-179, REF-180, REF-181, REF-182, REF-183, REF-184, REF-185, REF-186, REF-187, REF-188, REF-189, REF-190, REF-191, ART-050, REF-192, REF-193, REF-194, REF-195, REF-196, REF-197, ART-051, REF-198, REF-199, REF-200, REF-201, ART-052, REF-202, REF-203, REF-204, REF-205, REF-206, ART-053, REF-207, REF-208, REF-209, REF-210, REF-211, REF-212, REF-213, REF-214, ART-054, REF-215, REF-216, REF-217, REF-218, REF-219, ART-055, REF-220, REF-221, REF-222, REF-223, REF-224, ART-056, REF-225, REF-226, ART-057, REF-227, REF-228, REF-229, ART-058, REF-230, REF-231, REF-232, REF-233, ART-059, REF-234, REF-235, REF-236, REF-237, REF-238, REF-239, REF-240, ART-060, REF-241, REF-242, REF-243, REF-244, REF-245, REF-246, REF-247, ART-061, REF-248, REF-249, REF-250, REF-251, ART-062, REF-252, REF-253, REF-254, REF-255, ART-063, REF-256, REF-257, REF-258, REF-259, ART-064, REF-260, REF-261, REF-262, REF-263, REF-264, ART-065, REF-265, REF-266, REF-267, REF-268, REF-269, ART-066, REF-270, REF-271, REF-272, REF-273, REF-274, REF-275, ART-067, REF-276, REF-277, REF-278, REF-279, ART-068, REF-280, REF-281, REF-282, REF-283, ART-069, REF-284, REF-285, REF-286, REF-287, REF-288, REF-289, ART-070, REF-290, REF-291, REF-292, REF-293]
 tags: [knowledge, reading-guide, sources]
 ---
 
@@ -3283,6 +3283,51 @@ tags: [knowledge, reading-guide, sources]
 - **何が書かれているか**: 幼児向けの短い物語に対象を絞った合成データで小さいモデルを学習させた報告です。**1,000 万パラメータ未満**、あるいは Transformer のブロック 1 つという単純な構造でも、流暢で筋の通った複数段落の物語を生成できたとされています。同じ要旨が、当時の 1 億 2 千万パラメータ級の**汎用**モデルについて「数語を超えて一貫した英文をほとんど生成できない」と書いています。
 - **得られる示唆**: **反対方向の根拠として登録しました。** ここまでの資料だけだと「小さいモデルを自分で作るのは無意味」という結論になりますが、この報告は条件付きでそれを否定します。成立するのは**汎用で張り合う側ではなく、領域を狭める側**です。そして狭めた領域で良し悪しを言うには、その領域の正解を自分で用意できることが前提になるので、既存の「自分で確かめられる作業かどうか」という基準にそのまま接続します。限界は、2023 年の発表で、対象が英語の、しかも極端に狭めた領域であること。日本語でも成り立つかは測られていません。**採ったのは 2 つの向きだけで、パラメータ数の下限を基準として使ってはいません。**
 - **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/small-model-build-or-adopt/README.md](../foundation/small-model-build-or-adopt/README.md)（未検証）。
+
+### ART-070 同じ問いで両方を測り、比較相手が落ちていたことも自分で書いている
+
+- **URL**: <https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff>
+- **記事種別**: 個人の検証記録（2026-12-07 公開）
+- **現在の扱い**: `reference`（確認日 2026-12-08）
+- **何が書かれているか**: 架空の出張精算規程 120 件に対し、質問のたびに原資料を検索する構成と、受け取った時点でモデルに Markdown へ整理させておく構成を、同じ 72 問で比べた記録です。正答は整理した側が 70 問（97.2%）、検索する側が 45 問（62.5%）。応答時間の中央値は 17.79 秒と 11.46 秒、入力トークンは約 408 万（うちキャッシュ約 360 万）と約 132 万、整理側の作成・更新に約 21 分 32 秒。改定をまたぐ連泊の問いで差が出たと説明されています。**同じ記事の中に、同じ 72 問を語彙ベースの検索にかけると 72 問すべてで必要な資料が取れたのに、実際に使ったベクトル検索では 29 問だった、という記述があります。** 埋め込みは特定の OS に付属する文脈埋め込みを使っています。
+- **得られる示唆**: 入口として機能しました。代表にはしません。正答率の差は、整理したことの寄与と**比較相手の取得が落ちていた分**が混ざっており、記事の中では分けられていないためです。採ったのは 2 つ。(1) 測り方——同じ問いの集合で、正答・応答時間・トークン・前払いを並べた形。この手引きが「文書を置く方式では費用と品質が別々の実験でしか出ていない」と書いていた箇所を、限界付きで更新できました。(2) **比較相手の弱さが同じ記事に載っている**という扱いやすさ。著者が自分の構成の落ち方を測って公開しているので、読む側が差の帰属を判断できます。整理した側のほうが入力トークンが約 3 倍である点も、「整理すると安くなる」という一般化が成り立たないことの一例です。**正答率・応答時間・トークン・所要時間のどの値も、見込みとしては移していません。**
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/retrieval-structure-decision/README.md](../foundation/retrieval-structure-decision/README.md)、[../foundation/broken-baseline-gains/README.md](../foundation/broken-baseline-gains/README.md)（いずれも未検証）。
+
+### REF-290 提供元自身が、比較相手の直し方を数字で出している
+
+- **URL**: <https://www.anthropic.com/news/contextual-retrieval>
+- **記事種別**: 提供元の技術記事（2024-09-19 公開）
+- **現在の扱い**: `reference`（確認日 2026-12-08）
+- **何が書かれているか**: 断片に文脈を補ってから索引を作る手法の説明です。この領域に効くのは、手法そのものより**構成ごとの失敗率**のほうです。上位 20 件に正解が入らない割合として、埋め込み検索だけで 5.7%、語彙ベースの検索（BM25）を併用して 2.9%、さらに再順位付けを足して 1.9% が報告されています。もう 1 点、**知識ベースが 20 万トークン（およそ 500 ページ）以下なら、検索を組まずに全体をプロンプトへ入れてキャッシュするほうが簡潔**だと明記しています。評価の対象領域はコードベース、小説、論文などです。
+- **得られる示唆**: 代表の 1 つ。検索の構成を比べるときの**下限**を与えます。埋め込みだけの構成を「いまの経路」として比較に使うと、併用で消える分が後から入れたものの手柄になります。20 万トークンの目安は、取得の設計に入る前に総量を数えるという順序を作ります。限界は、提供元自身の記事で独立した評価ではないこと、対象領域に規程や法令が入っていないこと。採ったのは**構成の違いで失敗率がどう動くか**の向きと総量の目安だけで、この環境では測っていません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/retrieval-structure-decision/README.md](../foundation/retrieval-structure-decision/README.md)、[../foundation/broken-baseline-gains/README.md](../foundation/broken-baseline-gains/README.md)（いずれも未検証）。
+
+### REF-291 古い版はノイズではない。無い状態より悪い
+
+- **URL**: <https://aclanthology.org/2025.acl-long.301/>
+- **記事種別**: 査読を経た学会発表（2025-03-03 投稿、ACL 2025 本会議）
+- **現在の扱い**: `reference`（確認日 2026-12-08）
+- **何が書かれているか**: 知識ベースに古い情報が残っていることの影響を測るベンチマークです。96,124 問・219,463 文書。報告されている対比が中心で、**古い版の文書を 1 件混ぜると総合スコアが 24% 超下がり、有害な出力が最大 11 ポイント増える**一方、**問いと無関係な文書を 6 件足したときの低下は 2% 未満**でした。理由として、関連する資料が取れなかったときモデルは適切に不確かさを示すが、**古い版だけが取れたときは過信して誤る**ことが挙げられています。
+- **得られる示唆**: 代表の 1 つ。改定のある資料で何が起きているかを、「必要な資料を同時に引けない」という説明より具体的に与えます。古い版と無関係な文書で**桁が違う**ので、対策も別になります。この手引きが生成した文書について書いていた「間違った文書は無い状態より悪くなりうる」と同じ形が、**元の資料の側**で起きていることの根拠です。限界は、資料が Wikipedia のスナップショット由来で更新頻度が固定であること、急速に変わる領域を扱えないこと、複数の資料を統合する課題に限られることを著者自身が挙げている点。採ったのは**向きと桁の差**だけで、値は移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/retrieval-structure-decision/README.md](../foundation/retrieval-structure-decision/README.md)（未検証）。
+
+### REF-292 書き直す以外の答えが、層ごとに分けて測られている
+
+- **URL**: <https://arxiv.org/abs/2510.08109>
+- **記事種別**: 学会発表（2025-10-09 投稿、2026-11-27 改訂、Findings of EACL 2027）
+- **現在の扱い**: `reference`（確認日 2026-12-08）
+- **何が書かれているか**: 版を重ねる資料を扱うために、**版の系統を索引として明示的に持ち、問いの意図から該当する版へ振り分ける**構成です。寄与が層ごとに分けて報告されており、版の系統を持つだけで +21〜47 ポイント、その上に変更点の層を足して、明示的な変更でさらに +12〜15 ポイント、暗黙の変更で +21〜36 ポイント。最大 94.4%。評価はソフトウェアの版（869 問・882 版）と英国の改正法制（547 問・355 版）です。
+- **得られる示唆**: 改定への対処が「人とモデルで書き直す」の一択ではないことの根拠です。書き直す方式は人が内容を直接直せる代わりに改定のたびに人の時間がかかり、索引に版を持たせる方式は元の資料を書き換えない代わりに版が機械的に取れることを前提にします。どちらを選ぶかは**更新の担当が誰か**で決まる、という形に整理できました。限界は、提案手法の評価が著者らによるものであること、対象がソフトウェアの版と法制で社内規程ではないこと。採ったのは**別解の存在と層ごとに寄与を分けて出している形**だけで、値は移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/retrieval-structure-decision/README.md](../foundation/retrieval-structure-decision/README.md)（未検証）。
+
+### REF-293 提供元自身が、意味的類似度には別の API を勧めている
+
+- **URL**: <https://developer.apple.com/documentation/naturallanguage/nlcontextualembedding>
+- **記事種別**: 提供元の API ドキュメント（公開日の表示なし）
+- **現在の扱い**: `reference`（確認日 2026-12-08）
+- **何が書かれているか**: ある OS に付属する文脈埋め込みの公式説明です。想定されている用途として挙がっているのは、**テキスト分類や語のタグ付けのモデルを作るときの特徴抽出**で、公式の注記に **意味的な類似度の用途には別の埋め込み API を検討するよう**書かれています。入力できる系列長に上限があること、言語ごとにモデルを選ぶ必要があること、資産を事前に取得してから使うことも明記されています。
+- **得られる示唆**: 「手元の基盤に載っている埋め込み」が検索のために設計されているとは限らない、という確認項目の実例です。`ART-070` の検索側はこの API を土台にしており、同じ記事が報告した取得の落ち方（語彙検索 72、ベクトル検索 29）と整合します。採ったのは**公式が想定している用途と、意味的類似度について別の API を勧めている注記の存在**だけで、性能の比較も優劣も採っていません。限界は、提供元自身の資料で評価ではないこと、版で変わりうること。この環境では使っていません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/retrieval-structure-decision/README.md](../foundation/retrieval-structure-decision/README.md)、[../foundation/broken-baseline-gains/README.md](../foundation/broken-baseline-gains/README.md)（いずれも未検証）。
 
 ---
 

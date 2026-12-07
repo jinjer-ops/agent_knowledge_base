@@ -677,7 +677,7 @@ sources:
     topics: [documentation_generation, codebase_search, evaluation, benchmarks, coding_agents]
     status: reference
     intake: found
-    found_via: [ART-007]
+    found_via: [ART-007, ART-070]
     use_when: "取り込み時に生成した文書が、下流の課題解決と場所の特定にどれだけ効くかを一次情報で確かめる時"
     derived: [foundation/retrieval-structure-decision/README.md, knowledge/reading-guide.md]
   - id: REF-042
@@ -697,7 +697,7 @@ sources:
     topics: [documentation_generation, evaluation, hallucination, code_comprehension]
     status: reference
     intake: found
-    found_via: [ART-007]
+    found_via: [ART-007, ART-070]
     use_when: "生成した説明文をそのまま正本に置く前に、事実誤りがどの程度混ざるかを確かめる時"
     derived: [foundation/retrieval-structure-decision/README.md, knowledge/reading-guide.md]
   - id: REF-044
@@ -3511,3 +3511,52 @@ sources:
     found_via: [ART-069]
     use_when: "自分で作る価値が残るのは領域を狭める側だ、という反対方向の根拠が要る時"
     derived: [foundation/small-model-build-or-adopt/README.md, knowledge/reading-guide.md]
+  - id: ART-070
+    title: 原資料を探すRAGと、先に整理するLLM Wikiを比べてみた
+    url: https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff
+    published_at: 2026-12-07
+    topics: [knowledge_system, llm_wiki, retrieval, rag, evaluation, baselines, documentation_generation]
+    status: reference
+    intake: shared
+    use_when: "素材を都度検索する側と先に整理する側を同じ問いで比べた実例が要る時、比較相手の取得が落ちている例が要る時"
+    derived: [foundation/broken-baseline-gains/README.md, foundation/retrieval-structure-decision/README.md, knowledge/reading-guide.md]
+  - id: REF-290
+    title: Introducing Contextual Retrieval (Anthropic)
+    url: https://www.anthropic.com/news/contextual-retrieval
+    published_at: 2024-09-19
+    topics: [retrieval, rag, evaluation, baselines, cost, context]
+    status: reference
+    intake: found
+    found_via: [ART-070]
+    use_when: "検索の構成を比べる前に、語彙検索の併用と再順位付けでどこまで失敗率が下がるかを提供元の実測で確かめる時"
+    derived: [foundation/broken-baseline-gains/README.md, foundation/retrieval-structure-decision/README.md, knowledge/reading-guide.md]
+  - id: REF-291
+    title: "HoH: A Dynamic Benchmark for Evaluating the Impact of Outdated Information on Retrieval-Augmented Generation"
+    url: https://aclanthology.org/2025.acl-long.301/
+    published_at: 2025-03-03
+    topics: [retrieval, rag, evaluation, benchmarks, hallucination, knowledge_system]
+    status: reference
+    intake: found
+    found_via: [ART-070]
+    use_when: "改定のある資料で、古い版が取得結果に混ざることの害を無関係な文書と区別して確かめる時"
+    derived: [foundation/retrieval-structure-decision/README.md, knowledge/reading-guide.md]
+  - id: REF-292
+    title: "VersionRAG: Version-Aware Retrieval-Augmented Generation for Evolving Documents"
+    url: https://arxiv.org/abs/2510.08109
+    published_at: 2025-10-09
+    topics: [retrieval, rag, knowledge_system, evaluation, documentation_generation]
+    status: reference
+    intake: found
+    found_via: [ART-070]
+    use_when: "改定される資料を、書き直す以外の方法（版を索引に持たせて振り分ける）で扱う選択肢を確かめる時"
+    derived: [foundation/retrieval-structure-decision/README.md, knowledge/reading-guide.md]
+  - id: REF-293
+    title: NLContextualEmbedding (Apple Developer Documentation)
+    url: https://developer.apple.com/documentation/naturallanguage/nlcontextualembedding
+    published_at: null
+    topics: [retrieval, rag, local_models, baselines]
+    status: reference
+    intake: found
+    found_via: [ART-070]
+    use_when: "手元の基盤に載っている埋め込みを検索の土台にする前に、提供元が想定している用途を確かめる時"
+    derived: [foundation/broken-baseline-gains/README.md, foundation/retrieval-structure-decision/README.md, knowledge/reading-guide.md]
