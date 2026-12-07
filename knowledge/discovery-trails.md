@@ -681,6 +681,16 @@ tags: [knowledge, sources, discovery]
   - REF-278 Lessons from the Trenches on Reproducible Evaluation of Language Models <https://arxiv.org/abs/2405.14782>（`reference`）
   - REF-279 Qwen4-35B-A3B (Hugging Face model card) <https://huggingface.co/Qwen/Qwen4-35B-A3B>（`reference`）
 
+### ART-068 国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル
+
+- 共有した URL: <https://pc.watch.impress.co.jp/docs/news/2162361.html>
+- 見つけて使った資料:
+  - REF-100 A Systematic Evaluation of On-Device LLMs: Quantization, Performance, and Resources <https://arxiv.org/abs/2505.15030>（`reference`）
+  - REF-280 llm-jp-4.1-33b-thinking-eagle3 (Hugging Face model card) <https://huggingface.co/llm-jp/llm-jp-4.1-33b-thinking-eagle3>（`reference`）
+  - REF-281 Fast Inference from Transformers via Speculative Decoding <https://arxiv.org/abs/2211.17192>（`reference`）
+  - REF-282 Speculative Decoding (vLLM documentation) <https://docs.vllm.ai/en/latest/features/speculative_decoding/>（`reference`）
+  - REF-283 Introducing SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding <https://huggingface.co/blog/nvidia/speed-bench>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>
