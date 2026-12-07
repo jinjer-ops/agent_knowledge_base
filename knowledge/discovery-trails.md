@@ -702,6 +702,17 @@ tags: [knowledge, sources, discovery]
   - REF-288 Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws <https://arxiv.org/abs/2401.00448>（`reference`）
   - REF-289 TinyStories: How Small Can Language Models Be and Still Speak Coherent English? <https://arxiv.org/abs/2305.07759>（`reference`）
 
+### ART-070 原資料を探すRAGと、先に整理するLLM Wikiを比べてみた
+
+- 共有した URL: <https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff>
+- 見つけて使った資料:
+  - REF-041 Evaluating Repository-level Software Documentation via Question Answering and Feature-Driven Development <https://arxiv.org/abs/2604.06793>（`reference`）
+  - REF-043 Identifying Inaccurate Descriptions in LLM-generated Code Comments via Test Execution <https://arxiv.org/abs/2406.14836>（`reference`）
+  - REF-290 Introducing Contextual Retrieval (Anthropic) <https://www.anthropic.com/news/contextual-retrieval>（`reference`）
+  - REF-291 HoH: A Dynamic Benchmark for Evaluating the Impact of Outdated Information on Retrieval-Augmented Generation <https://aclanthology.org/2025.acl-long.301/>（`reference`）
+  - REF-292 VersionRAG: Version-Aware Retrieval-Augmented Generation for Evolving Documents <https://arxiv.org/abs/2510.08109>（`reference`）
+  - REF-293 NLContextualEmbedding (Apple Developer Documentation) <https://developer.apple.com/documentation/naturallanguage/nlcontextualembedding>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>

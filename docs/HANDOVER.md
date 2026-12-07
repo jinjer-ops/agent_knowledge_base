@@ -17,9 +17,9 @@ This repository is the single entry point for reusable agent-environment guidanc
 
 Acceptance criteria: a new reader can identify the three areas from the README, apply a generic Claude Code starter without overwriting local settings, find every supplied article through the reading guide, and tell from the registry whether a source is adopted or kept only for reference.
 
-## Current state — 2026-12-07
+## Current state — 2026-12-08
 
-Sources: 358 records in `knowledge/sources/articles.yml`, made up of 69 article records (`ART-001`–`ART-069`) and 289 official or reference records (`REF-001`–`REF-289`). Current status split: 8 `adopted`, 350 `reference`, 0 `experiment`.
+Sources: 363 records in `knowledge/sources/articles.yml`, made up of 70 article records (`ART-001`–`ART-070`) and 293 official or reference records (`REF-001`–`REF-293`). Current status split: 8 `adopted`, 355 `reference`, 0 `experiment`.
 
 Human entry point: `knowledge/reading-guide.md` holds one Japanese card per source, 358 cards in total, covering what each URL says, what it implies here, its current status, and the evidence that supports that status. `ART-013` is adopted only for the general automation-safety principle in `foundation/README.md`; its reported figures are not treated as local verification, and a re-check on 2026-10-06 found the article is member-gated past the second page, so the card records that the earlier full read could not be repeated and that the judgement now rests on the primary sources `REF-049`–`REF-057`. A later page of that article carries its own URL; it is covered by the same `ART-013` card rather than a second source record, since one article gets one ID.
 
