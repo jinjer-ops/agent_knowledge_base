@@ -363,9 +363,9 @@ sources:
     topics: [context_management, claude_code, agent_instructions, skills]
     status: reference
     intake: found
-    found_via: [ART-003, ART-015, ART-023, ART-025, ART-031, ART-035]
+    found_via: [ART-003, ART-015, ART-023, ART-025, ART-031, ART-035, ART-071]
     use_when: "起動時に何が読み込まれるか、要約で何が消えて何が戻るかを確認する時、実際の占有を測る時"
-    derived: [foundation/autonomous-loop-delegation/README.md, foundation/claude-code/README.md, foundation/claude-code/hooks/always-on-budget/README.md, foundation/comprehension-debt/README.md, foundation/heavy-read-delegation/README.md, foundation/instruction-upkeep/README.md, foundation/skill-authoring/README.md, foundation/token-drain-review/README.md, knowledge/reading-guide.md]
+    derived: [foundation/autonomous-loop-delegation/README.md, foundation/claude-code/README.md, foundation/claude-code/hooks/always-on-budget/README.md, foundation/comprehension-debt/README.md, foundation/heavy-read-delegation/README.md, foundation/instruction-upkeep/README.md, foundation/prompt-cache-prefix/README.md, foundation/skill-authoring/README.md, foundation/token-drain-review/README.md, knowledge/reading-guide.md]
   - id: REF-018
     title: Effective context engineering for AI agents
     url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
@@ -501,9 +501,9 @@ sources:
     topics: [cost_control, context_management, scheduled_tasks, claude_code]
     status: reference
     intake: found
-    found_via: [ART-025, ART-027, ART-028]
+    found_via: [ART-025, ART-027, ART-028, ART-071]
     use_when: "使用の割り当て内訳、待機中に減る原因、公式が勧める削減方法と版の要件を確認する時"
-    derived: [foundation/claude-code/hooks/always-on-budget/README.md, foundation/cost-change-evaluation/README.md, foundation/model-tier-selection/README.md, foundation/token-drain-review/README.md, knowledge/reading-guide.md]
+    derived: [foundation/claude-code/hooks/always-on-budget/README.md, foundation/cost-change-evaluation/README.md, foundation/model-tier-selection/README.md, foundation/prompt-cache-prefix/README.md, foundation/token-drain-review/README.md, knowledge/reading-guide.md]
   - id: REF-028
     title: Connect to tools with MCP (Claude Code)
     url: https://code.claude.com/docs/en/mcp
@@ -2751,9 +2751,9 @@ sources:
     topics: [cost, context, caching, claude_code, measurement]
     status: reference
     intake: found
-    found_via: [ART-056, ART-066]
+    found_via: [ART-056, ART-066, ART-071]
     use_when: "毎回読ませている共通部分を削る判断の前に、繰り返し部分が実際どの単価で課金されるかを確かめる時。短命なプロセスを何度も起動する形や、並列に投げる形でキャッシュが効くかを確かめる時"
-    derived: [foundation/cross-vendor-agent-cli/README.md, foundation/memory-upkeep/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+    derived: [foundation/cross-vendor-agent-cli/README.md, foundation/memory-upkeep/README.md, foundation/prompt-cache-prefix/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
   - id: REF-226
     title: "We Are What We Repeatedly Do: Improving Long Context Instruction Following"
     url: https://aclanthology.org/2026.findings-eacl.254/
@@ -3560,3 +3560,62 @@ sources:
     found_via: [ART-070]
     use_when: "手元の基盤に載っている埋め込みを検索の土台にする前に、提供元が想定している用途を確かめる時"
     derived: [foundation/broken-baseline-gains/README.md, foundation/retrieval-structure-decision/README.md, knowledge/reading-guide.md]
+  - id: ART-071
+    title: ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み
+    url: https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1
+    published_at: 2026-12-08
+    topics: [cost, context, caching, compaction, claude_code, measurement]
+    status: reference
+    intake: shared
+    use_when: "離席から戻った1通目だけ重いと気づいた時の入口（仕組み・設定・閾値は一次情報で確かめ、削減率は移さない）"
+    derived: [foundation/prompt-cache-prefix/README.md, knowledge/reading-guide.md]
+  - id: REF-294
+    title: How Claude Code uses prompt caching
+    url: https://code.claude.com/docs/en/prompt-caching
+    published_at: null
+    topics: [cost, context, caching, compaction, claude_code, subagents]
+    status: reference
+    intake: found
+    found_via: [ART-071]
+    use_when: "どの操作が前方一致を壊すか、どの要求にどの寿命が付くか、離席をまたぐときに畳むか畳まないかを決める時"
+    derived: [foundation/prompt-cache-prefix/README.md, foundation/token-drain-review/README.md, knowledge/reading-guide.md]
+  - id: REF-295
+    title: Settings reference (Claude Code)
+    url: https://code.claude.com/docs/en/settings-reference
+    published_at: null
+    topics: [claude_code, configuration, cost, context, compaction]
+    status: reference
+    intake: found
+    found_via: [ART-071]
+    use_when: "キャッシュの寿命や自動の畳み込みを設定で動かす時、記事に出てくるキー名を現行の一覧で引き直す時"
+    derived: [foundation/prompt-cache-prefix/README.md, knowledge/reading-guide.md]
+  - id: REF-296
+    title: Environment variables (Claude Code)
+    url: https://code.claude.com/docs/en/env-vars
+    published_at: null
+    topics: [claude_code, configuration, cost, context, compaction]
+    status: reference
+    intake: found
+    found_via: [ART-071]
+    use_when: "自動の畳み込みが効き始める文脈の大きさと、その下限を確かめる時"
+    derived: [foundation/prompt-cache-prefix/README.md, knowledge/reading-guide.md]
+  - id: REF-297
+    title: "Cache TTL silently regressed from 1h to 5m around early March 2026, causing quota and cost inflation (anthropics/claude-code issue #46829)"
+    url: https://github.com/anthropics/claude-code/issues/46829
+    published_at: 2026-04-12
+    topics: [cost, caching, measurement, claude_code, evaluation]
+    status: reference
+    intake: found
+    found_via: [ART-071]
+    use_when: "キャッシュの寿命を前提にした節約の話を読む前に、自分の要求に実際どの寿命が付いているかを疑う必要がある時"
+    derived: [foundation/prompt-cache-prefix/README.md, knowledge/reading-guide.md]
+  - id: REF-298
+    title: "Lessons from building Claude Code: Prompt caching is everything"
+    url: https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/
+    published_at: 2026-04-30
+    topics: [caching, cost, agent_design, claude_code, context]
+    status: reference
+    intake: found
+    found_via: [ART-071]
+    use_when: "自分でエージェントを組むとき、機能の切り替えを前方一致を壊さない形へ寄せる設計例が要る時"
+    derived: [foundation/prompt-cache-prefix/README.md, knowledge/reading-guide.md]

@@ -713,6 +713,19 @@ tags: [knowledge, sources, discovery]
   - REF-292 VersionRAG: Version-Aware Retrieval-Augmented Generation for Evolving Documents <https://arxiv.org/abs/2510.08109>（`reference`）
   - REF-293 NLContextualEmbedding (Apple Developer Documentation) <https://developer.apple.com/documentation/naturallanguage/nlcontextualembedding>（`reference`）
 
+### ART-071 ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み
+
+- 共有した URL: <https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1>
+- 見つけて使った資料:
+  - REF-017 Explore the context window (Claude Code) <https://code.claude.com/docs/en/context-window>（`reference`）
+  - REF-027 Manage costs effectively (Claude Code) <https://code.claude.com/docs/en/costs>（`reference`）
+  - REF-225 Prompt caching (Claude Docs) <https://platform.claude.com/docs/en/build-with-claude/prompt-caching>（`reference`）
+  - REF-294 How Claude Code uses prompt caching <https://code.claude.com/docs/en/prompt-caching>（`reference`）
+  - REF-295 Settings reference (Claude Code) <https://code.claude.com/docs/en/settings-reference>（`reference`）
+  - REF-296 Environment variables (Claude Code) <https://code.claude.com/docs/en/env-vars>（`reference`）
+  - REF-297 Cache TTL silently regressed from 1h to 5m around early March 2026, causing quota and cost inflation (anthropics/claude-code issue #46829) <https://github.com/anthropics/claude-code/issues/46829>（`reference`）
+  - REF-298 Lessons from building Claude Code: Prompt caching is everything <https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>
