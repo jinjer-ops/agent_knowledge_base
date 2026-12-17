@@ -726,6 +726,20 @@ tags: [knowledge, sources, discovery]
   - REF-297 Cache TTL silently regressed from 1h to 5m around early March 2026, causing quota and cost inflation (anthropics/claude-code issue #46829) <https://github.com/anthropics/claude-code/issues/46829>（`reference`）
   - REF-298 Lessons from building Claude Code: Prompt caching is everything <https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/>（`reference`）
 
+### ART-072 AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策
+
+- 共有した URL: <https://news.yahoo.co.jp/articles/a8ee30c71cd0269a91cdb089c85cdd6a2df51763>
+- 見つけて使った資料:
+  - REF-081 Is Self-Repair a Silver Bullet for Code Generation? <https://arxiv.org/abs/2306.09896>（`reference`）
+  - REF-082 Natural emergent misalignment from reward hacking <https://www.anthropic.com/research/emergent-misalignment-reward-hacking>（`reference`）
+  - REF-177 SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents <https://arxiv.org/abs/2605.21384>（`reference`）
+  - REF-249 ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases <https://arxiv.org/abs/2510.20270>（`reference`）
+  - REF-299 Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding <https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding>（`reference`）
+  - REF-300 swarm-coordinator (GoogleCloudLabs/swarm-coordinator) <https://github.com/GoogleCloudLabs/swarm-coordinator>（`reference`）
+  - REF-301 Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate with Their Effectiveness? (Replicability Study) <https://arxiv.org/abs/2607.22880>（`reference`）
+  - REF-302 Does mutation testing improve testing practices? <https://arxiv.org/abs/2103.07189>（`reference`）
+  - REF-303 Rethinking Verification for LLM Code Generation: From Generation to Testing <https://arxiv.org/abs/2507.06920>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>
