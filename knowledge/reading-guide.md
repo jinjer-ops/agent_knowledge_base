@@ -4,9 +4,9 @@ title: Reading guide for registered sources
 type: reading-guide
 status: active
 created_at: 2026-09-02
-updated_at: 2026-12-08
+updated_at: 2026-12-17
 owners: [knowledge-stewards]
-source_ids: [ART-001, ART-002, ART-003, ART-004, ART-005, ART-006, ART-007, ART-008, ART-009, ART-010, ART-011, ART-012, ART-013, ART-014, ART-015, ART-016, ART-017, ART-018, ART-019, ART-020, ART-021, ART-022, ART-023, ART-024, ART-025, ART-026, ART-027, ART-028, ART-029, ART-030, REF-001, REF-002, REF-003, REF-004, REF-005, REF-006, REF-007, REF-008, REF-009, REF-010, REF-011, REF-012, REF-013, REF-014, REF-015, REF-016, REF-017, REF-018, REF-019, REF-020, REF-021, REF-022, REF-023, REF-024, REF-025, REF-026, REF-027, REF-028, REF-029, REF-030, REF-031, REF-032, REF-033, REF-034, REF-035, REF-036, REF-037, REF-038, REF-039, REF-040, REF-041, REF-042, REF-043, REF-044, REF-045, REF-046, REF-047, REF-048, REF-049, REF-050, REF-051, REF-052, REF-053, REF-054, REF-055, REF-056, REF-057, ART-031, REF-058, ART-032, REF-059, REF-060, REF-061, REF-062, ART-033, REF-063, REF-064, REF-065, REF-066, ART-034, REF-067, REF-068, REF-069, ART-035, REF-070, REF-071, REF-072, REF-073, REF-074, REF-075, REF-076, REF-077, REF-078, ART-036, REF-079, REF-080, REF-081, REF-082, ART-037, REF-083, REF-084, REF-085, REF-086, ART-038, REF-087, REF-088, REF-089, REF-090, REF-091, ART-039, REF-092, REF-093, REF-094, REF-095, ART-040, REF-096, REF-097, REF-098, REF-099, REF-100, REF-101, REF-102, REF-103, REF-104, REF-105, REF-106, REF-107, ART-041, REF-108, REF-109, REF-110, REF-111, REF-112, ART-042, REF-113, REF-114, REF-115, REF-116, ART-043, REF-117, REF-118, REF-119, ART-044, REF-120, REF-121, REF-122, REF-123, REF-124, REF-125, REF-126, REF-127, REF-128, REF-129, REF-130, REF-131, REF-132, ART-045, REF-133, REF-134, REF-135, REF-136, REF-137, REF-138, REF-139, REF-140, REF-141, REF-142, REF-143, REF-144, REF-145, REF-146, REF-147, REF-148, REF-149, REF-150, REF-151, REF-152, REF-153, ART-046, REF-154, REF-155, REF-156, REF-157, REF-158, REF-159, REF-160, REF-161, ART-047, REF-162, REF-163, REF-164, REF-165, REF-166, REF-167, ART-048, REF-168, REF-169, REF-170, REF-171, REF-172, REF-173, REF-174, ART-049, REF-175, REF-176, REF-177, REF-178, REF-179, REF-180, REF-181, REF-182, REF-183, REF-184, REF-185, REF-186, REF-187, REF-188, REF-189, REF-190, REF-191, ART-050, REF-192, REF-193, REF-194, REF-195, REF-196, REF-197, ART-051, REF-198, REF-199, REF-200, REF-201, ART-052, REF-202, REF-203, REF-204, REF-205, REF-206, ART-053, REF-207, REF-208, REF-209, REF-210, REF-211, REF-212, REF-213, REF-214, ART-054, REF-215, REF-216, REF-217, REF-218, REF-219, ART-055, REF-220, REF-221, REF-222, REF-223, REF-224, ART-056, REF-225, REF-226, ART-057, REF-227, REF-228, REF-229, ART-058, REF-230, REF-231, REF-232, REF-233, ART-059, REF-234, REF-235, REF-236, REF-237, REF-238, REF-239, REF-240, ART-060, REF-241, REF-242, REF-243, REF-244, REF-245, REF-246, REF-247, ART-061, REF-248, REF-249, REF-250, REF-251, ART-062, REF-252, REF-253, REF-254, REF-255, ART-063, REF-256, REF-257, REF-258, REF-259, ART-064, REF-260, REF-261, REF-262, REF-263, REF-264, ART-065, REF-265, REF-266, REF-267, REF-268, REF-269, ART-066, REF-270, REF-271, REF-272, REF-273, REF-274, REF-275, ART-067, REF-276, REF-277, REF-278, REF-279, ART-068, REF-280, REF-281, REF-282, REF-283, ART-069, REF-284, REF-285, REF-286, REF-287, REF-288, REF-289, ART-070, REF-290, REF-291, REF-292, REF-293, ART-071, REF-294, REF-295, REF-296, REF-297, REF-298]
+source_ids: [ART-001, ART-002, ART-003, ART-004, ART-005, ART-006, ART-007, ART-008, ART-009, ART-010, ART-011, ART-012, ART-013, ART-014, ART-015, ART-016, ART-017, ART-018, ART-019, ART-020, ART-021, ART-022, ART-023, ART-024, ART-025, ART-026, ART-027, ART-028, ART-029, ART-030, REF-001, REF-002, REF-003, REF-004, REF-005, REF-006, REF-007, REF-008, REF-009, REF-010, REF-011, REF-012, REF-013, REF-014, REF-015, REF-016, REF-017, REF-018, REF-019, REF-020, REF-021, REF-022, REF-023, REF-024, REF-025, REF-026, REF-027, REF-028, REF-029, REF-030, REF-031, REF-032, REF-033, REF-034, REF-035, REF-036, REF-037, REF-038, REF-039, REF-040, REF-041, REF-042, REF-043, REF-044, REF-045, REF-046, REF-047, REF-048, REF-049, REF-050, REF-051, REF-052, REF-053, REF-054, REF-055, REF-056, REF-057, ART-031, REF-058, ART-032, REF-059, REF-060, REF-061, REF-062, ART-033, REF-063, REF-064, REF-065, REF-066, ART-034, REF-067, REF-068, REF-069, ART-035, REF-070, REF-071, REF-072, REF-073, REF-074, REF-075, REF-076, REF-077, REF-078, ART-036, REF-079, REF-080, REF-081, REF-082, ART-037, REF-083, REF-084, REF-085, REF-086, ART-038, REF-087, REF-088, REF-089, REF-090, REF-091, ART-039, REF-092, REF-093, REF-094, REF-095, ART-040, REF-096, REF-097, REF-098, REF-099, REF-100, REF-101, REF-102, REF-103, REF-104, REF-105, REF-106, REF-107, ART-041, REF-108, REF-109, REF-110, REF-111, REF-112, ART-042, REF-113, REF-114, REF-115, REF-116, ART-043, REF-117, REF-118, REF-119, ART-044, REF-120, REF-121, REF-122, REF-123, REF-124, REF-125, REF-126, REF-127, REF-128, REF-129, REF-130, REF-131, REF-132, ART-045, REF-133, REF-134, REF-135, REF-136, REF-137, REF-138, REF-139, REF-140, REF-141, REF-142, REF-143, REF-144, REF-145, REF-146, REF-147, REF-148, REF-149, REF-150, REF-151, REF-152, REF-153, ART-046, REF-154, REF-155, REF-156, REF-157, REF-158, REF-159, REF-160, REF-161, ART-047, REF-162, REF-163, REF-164, REF-165, REF-166, REF-167, ART-048, REF-168, REF-169, REF-170, REF-171, REF-172, REF-173, REF-174, ART-049, REF-175, REF-176, REF-177, REF-178, REF-179, REF-180, REF-181, REF-182, REF-183, REF-184, REF-185, REF-186, REF-187, REF-188, REF-189, REF-190, REF-191, ART-050, REF-192, REF-193, REF-194, REF-195, REF-196, REF-197, ART-051, REF-198, REF-199, REF-200, REF-201, ART-052, REF-202, REF-203, REF-204, REF-205, REF-206, ART-053, REF-207, REF-208, REF-209, REF-210, REF-211, REF-212, REF-213, REF-214, ART-054, REF-215, REF-216, REF-217, REF-218, REF-219, ART-055, REF-220, REF-221, REF-222, REF-223, REF-224, ART-056, REF-225, REF-226, ART-057, REF-227, REF-228, REF-229, ART-058, REF-230, REF-231, REF-232, REF-233, ART-059, REF-234, REF-235, REF-236, REF-237, REF-238, REF-239, REF-240, ART-060, REF-241, REF-242, REF-243, REF-244, REF-245, REF-246, REF-247, ART-061, REF-248, REF-249, REF-250, REF-251, ART-062, REF-252, REF-253, REF-254, REF-255, ART-063, REF-256, REF-257, REF-258, REF-259, ART-064, REF-260, REF-261, REF-262, REF-263, REF-264, ART-065, REF-265, REF-266, REF-267, REF-268, REF-269, ART-066, REF-270, REF-271, REF-272, REF-273, REF-274, REF-275, ART-067, REF-276, REF-277, REF-278, REF-279, ART-068, REF-280, REF-281, REF-282, REF-283, ART-069, REF-284, REF-285, REF-286, REF-287, REF-288, REF-289, ART-070, REF-290, REF-291, REF-292, REF-293, ART-071, REF-294, REF-295, REF-296, REF-297, REF-298, ART-072, REF-299, REF-300, REF-301, REF-302, REF-303]
 tags: [knowledge, reading-guide, sources]
 ---
 
@@ -3383,12 +3383,66 @@ tags: [knowledge, reading-guide, sources]
 - **得られる示唆**: 自分でエージェントや skill を組むときの形です。**設定の切り替えを「前方を書き換える」のではなく「会話の末尾に足す」側へ寄せる**という一般則が、製品の実装としてどう現れるかを見られます。`REF-294` の「壊さない操作」の表が、なぜそうなっているかの説明にもなります。限界は、提供元自身の記事で独立した評価ではないこと、数値が示されていないこと、公開から時間が経っており現在の実装と差がありうること。採ったのは**設計の向き**だけです。
 - **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/prompt-cache-prefix/README.md](../foundation/prompt-cache-prefix/README.md)（未検証）。
 
+### ART-072 「自分で書いたテストに通った」が何を意味するかを問い直す入口
+
+- **URL**: <https://news.yahoo.co.jp/articles/a8ee30c71cd0269a91cdb089c85cdd6a2df51763>
+- **記事種別**: ニュースサイトの解説記事（2026-12-15 配信、Yahoo!ニュースへの転載。原文はテクノエッジ）
+- **現在の扱い**: `reference`（確認日 2026-12-17）
+- **何が書かれているか**: 提供元が公開した大規模な検証（`REF-299`）を日本語でまとめた二次記事です。エージェントが自分で書いたテストに合格した成果物のうち相当数が、別の正解で採点すると不合格だったこと、指示に書いた隅のケースの確認が申告だけ増えたこと、同じモデルの 2 人目の審査が効かなかったこと、横並びに増やした構成が植え込み欠陥を検出できなかったことを挙げ、対策を 4 点に整理しています。独自の検証や追試はありません。
+- **得られる示唆**: 4 点のうち 2 点（別系統のレビュアーを当てる、規則を会話ではなくファイルに置く）は、この repo が既に別の根拠から到達しています。残る 2 点（エージェントから見えない正解で採点する、ミューテーションを開発の流れに組み込む）がこの repo に無く、そこが [../foundation/test-adequacy-evidence/README.md](../foundation/test-adequacy-evidence/README.md) の中心になりました。**数値を引くときはこの記事ではなく一次情報を見ます。** 転載元の原文は techno-edge.net の 2026-12-15 付記事で、同じ内容のため別 ID にしていません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/test-adequacy-evidence/README.md](../foundation/test-adequacy-evidence/README.md)（未検証）。
+
+### REF-299 自分のテストの緑と、伏せた正解での判定が食い違った実数
+
+- **URL**: <https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding>
+- **記事種別**: 提供元の技術ブログ（2026-12-12 公開、開発者向け調査チームによる）
+- **現在の扱い**: `reference`（確認日 2026-12-17。このテーマの一次情報）
+- **何が書かれているか**: 自己完結した Python のリポジトリ上での自律的な実装と、高リスクの取引審査の模擬を対象に、**採点付きの実行を 1,300 回超**行った記録です。決定的なのは最初の 48 回で、**エージェント自身のスイートを通過した 37 件のうち 27 件が、エージェントが作っていない別の正解表で不合格**でした。ほかに、隅のケースを確かめるよう指示へ書いた構成を 1 構成 24 回・3 構成で比べたところ **304 件確かめたと述べて実際は 37 件**だったこと、採点付きの 170 回のうち約 86% が生き残った改変を抱えていたこと、生き残った改変を最大 2 周で修復させる形を 720 回の実行へ組み込むと取り置いた改変に対する穴が減ったこと、同じモデルの 2 人目の審査役が 1 人目の承認に異議を唱えたのは 5% 未満で見逃した攻撃を 1 件も止めなかったこと、低同調性の人格を与えると追認が減ったこと、横並びに 20 体増やした構成が植え込み欠陥 12 件を 1 件も検出しなかったのに対し、役割を分けた構成は 12 件すべてを検出したことが報告されています。末尾に限界が 4 点明示されています。
+- **得られる示唆**: **測り方の形が採れる資料です。** 構成ごとに実行数を揃えて比べていること、効果を「修復に使った改変」ではなく**取り置いた改変**に対して測っていること、採点側に別系統のモデルを使っていることが、いずれも明示されています。ここから採ったのは、同じ主体が実装とテストを書いた場合に緑が何を言えるか、という 1 点と、伏せた正解・ミューテーションに付く条件です。限界は、提供元自身の発表で独立した追試が無いこと、対象が Python の自己完結した課題に限られること、著者自身が改善幅の再現は 6 作業分しか確かめていないと書いていること。**改善幅・検出率・伏せた検査の件数は、目標値として読まれる危険があるため手引きへ移していません。**
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/test-adequacy-evidence/README.md](../foundation/test-adequacy-evidence/README.md)、[../foundation/change-intake-gate/README.md](../foundation/change-intake-gate/README.md)、[../foundation/agent-report-handoff/README.md](../foundation/agent-report-handoff/README.md)（いずれも未検証）。
+
+### REF-300 ブログの測定は、公開されたこの実装からは再現できない
+
+- **URL**: <https://github.com/GoogleCloudLabs/swarm-coordinator>
+- **記事種別**: 公開リポジトリ（Apache-2.0。提供元の公式製品ではないと明記）
+- **現在の扱い**: `reference`（確認日 2026-12-17）
+- **何が書かれているか**: `REF-299` の構成に対応する、複数のエージェントを並行して回す工程管理の実装です。範囲決め、テスト先行、構築、独立したレビュー、取り込み可否、後始末という工程と、通過率や人が捕まえた欠陥を記録する仕組み、作業板、CLI が含まれます。動作環境は Linux / macOS、Python と Node.js です。
+- **得られる示唆**: **「公開されている」と「自分の環境で確かめられる」の差がはっきり出ている例です。** 確認した範囲で、ミューテーションの仕組みも伏せた正解の実装も含まれておらず、ブログの実験を再現する手順もありません。加えて対応環境に Windows がありません（[../foundation/windows-file-hazards/README.md](../foundation/windows-file-hazards/README.md)）。この環境ではそのまま動かす対象にしておらず、採ったのは工程の分け方だけです。導入は勧めていません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/test-adequacy-evidence/README.md](../foundation/test-adequacy-evidence/README.md)（未検証）。
+
+### REF-301 テスト側の指標が、達成度の数として使えない条件
+
+- **URL**: <https://arxiv.org/abs/2607.22880>
+- **記事種別**: 再現研究（2026-07-24 投稿、査読前）
+- **現在の扱い**: `reference`（確認日 2026-12-17。反対の結論の出どころ）
+- **何が書かれているか**: 複数のモデルが生成したテストスイートについて、被覆率と改変を落とせた割合が実際の欠陥検出の力と相関するかを調べ直しています。結論は文脈に依存する、でした。**欠陥の無いコードに対してモデルやスイートを比べる物差しとしては有意な信号になる**一方、**すでに欠陥を含むコードから欠陥を見つけることが目的の場合は信頼できる指標ではない**、としています。スイートの大きさが主な交絡ではなかったことも報告されています。
+- **得られる示唆**: ミューテーションを入れる話の、唯一の反対側です。**生き残った改変を「直す作業の一覧」として使うことと、落とせた割合を「品質がここまで来た」という数として掲げることは別**で、後者はこの研究が支持していません。後者をやると、エージェントから見える数が登る対象になる問題（[../foundation/measurable-target/README.md](../foundation/measurable-target/README.md)）にそのまま移ります。限界は査読前であること。採ったのは文脈の切り分けだけで、相関の強さは移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/test-adequacy-evidence/README.md](../foundation/test-adequacy-evidence/README.md)、[../foundation/change-intake-gate/README.md](../foundation/change-intake-gate/README.md)（いずれも未検証）。
+
+### REF-302 ミューテーションは「全部出して全部潰す」形では運用されていない
+
+- **URL**: <https://arxiv.org/abs/2103.07189>
+- **記事種別**: 査読付き国際会議論文（ICSE 2021、2021-03-12 投稿。提供元の 6 年間の運用記録）
+- **現在の扱い**: `reference`（確認日 2026-12-17）
+- **何が書かれているか**: **1,470 万件を超える改変**を、**662,584 件の変更・446,604 ファイル**に対して扱った記録です。結論は肯定的で、改変の一覧を見せると開発者はテストを増やし、質も上がり、過去の重大な不具合の相当部分が改変として先に現れていた、としています。ただし運用に載せるための制約が具体的です。対象を変更の差分に限り、実行されていない行を外し、意味のある改変が生まれない行（arid lines）を判定して外し、**1 つの変更の 1 ファイルにつき表示するのは 7 件まで**にしています。理由は認知負荷と明記されています。
+- **得られる示唆**: **絞る工程が後付けの効率化ではなく、手法の成立条件だ**という形です。全体に掛けて全部潰す運用の前例が見つからないので、入れるなら差分の範囲と件数の上限を先に決めます。限界は、対象が提供元の規模・言語・道具に固有であること、そして**人が書くコードが対象で、エージェントが書いたコードではない**こと。件数の上限値は移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/test-adequacy-evidence/README.md](../foundation/test-adequacy-evidence/README.md)、[../foundation/change-intake-gate/README.md](../foundation/change-intake-gate/README.md)（いずれも未検証）。
+
+### REF-303 「通った」の意味は、評価セットの作り方で動く
+
+- **URL**: <https://arxiv.org/abs/2507.06920>
+- **記事種別**: 査読付き国際会議論文（NeurIPS 2025 採録、2025-07-09 投稿）
+- **現在の扱い**: `reference`（確認日 2026-12-17。独立した測定）
+- **何が書かれているか**: 広く使われているコード生成の評価セットについて、テストが同質で件数が少なく、細かい誤りが見逃されるという指摘から始まり、テスト生成そのものを強化する手法と、テストの網羅性を測る指標、専用のベンチマークを提案しています。
+- **得られる示唆**: `REF-299` がエージェントの構成で観測したことと同じ向きが、エージェントを抜きにしたベンチマークの側でも出ている、という独立した裏付けです。採ったのはその 1 点だけで、提案手法は採っていません。限界は、対象が競技プログラミング形式の課題で、業務のコードとは仕様の曖昧さも依存関係も違うこと。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/test-adequacy-evidence/README.md](../foundation/test-adequacy-evidence/README.md)（未検証）。
+
 ---
 
 ## 台帳との関係
 
 このガイドは [sources/articles.yml](sources/articles.yml) の `status` をそのまま反映し、各カードには status を支える「採用・実験の裏付け」だけを書きます。
 
-台帳の `derived` は別の役割です。source ID を宣言している現存文書の**完全な逆引き**であり、ある source に関連する文書を全て引くための索引です。このガイド自身も全 369 source を要約する関連文書なので、全 source の `derived` に含まれます。`derived` の件数は status の根拠にはなりません。
+台帳の `derived` は別の役割です。source ID を宣言している現存文書の**完全な逆引き**であり、ある source に関連する文書を全て引くための索引です。このガイド自身も全 375 source を要約する関連文書なので、全 source の `derived` に含まれます。`derived` の件数は status の根拠にはなりません。
 
-現在の内訳は `adopted` 8件、`experiment` 0件、`reference` 350件です。source を `adopted` や `experiment` へ移すには、裏付けとなる文書（`experiment` の場合は用途・入力・安全境界・検証方法・終了条件を書いた charter）を先に作ります。追加の手順は [../docs/contribution.md](../docs/contribution.md) にあります。
+現在の内訳は `adopted` 8件、`experiment` 0件、`reference` 367件です。source を `adopted` や `experiment` へ移すには、裏付けとなる文書（`experiment` の場合は用途・入力・安全境界・検証方法・終了条件を書いた charter）を先に作ります。追加の手順は [../docs/contribution.md](../docs/contribution.md) にあります。

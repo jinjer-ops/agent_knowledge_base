@@ -1131,9 +1131,9 @@ sources:
     topics: [evaluation, verification, reliability, agent_orchestration]
     status: reference
     intake: found
-    found_via: [ART-036, ART-039]
+    found_via: [ART-036, ART-039, ART-072]
     use_when: "エージェントに直させる構成が効くかを、フィードバックの出どころと質、そして費用込みで判断する時"
-    derived: [foundation/generated-prose-style/README.md, foundation/review-design/README.md, knowledge/reading-guide.md]
+    derived: [foundation/generated-prose-style/README.md, foundation/review-design/README.md, foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
   - id: REF-082
     title: Natural emergent misalignment from reward hacking
     url: https://www.anthropic.com/research/emergent-misalignment-reward-hacking
@@ -1141,9 +1141,9 @@ sources:
     topics: [reliability, verification, quality_gates, evaluation]
     status: reference
     intake: found
-    found_via: [ART-036, ART-049]
+    found_via: [ART-036, ART-049, ART-072]
     use_when: "検査を通すこと自体を目標にする構成の危うさを、実際に観測された手口で確かめる時"
-    derived: [foundation/measurable-target/README.md, foundation/review-design/README.md, knowledge/reading-guide.md]
+    derived: [foundation/measurable-target/README.md, foundation/review-design/README.md, foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
   - id: ART-037
     title: トークンをケチってレビューをローカルLLMにやらせた話
     url: https://zenn.dev/k_motoki/articles/11de0ba46dd1ee
@@ -2208,9 +2208,9 @@ sources:
     topics: [reward_hacking, benchmarks, coding_agents, held_out_tests]
     status: reference
     intake: found
-    found_via: [ART-049]
+    found_via: [ART-049, ART-072]
     use_when: "エージェントが合否を確かめる検査を、どこまで見せてよいか決める時"
-    derived: [foundation/cost-change-evaluation/README.md, foundation/measurable-target/README.md, knowledge/reading-guide.md]
+    derived: [foundation/cost-change-evaluation/README.md, foundation/measurable-target/README.md, foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
   - id: REF-178
     title: Why lab and field data can be different (and what to do about it)
     url: https://web.dev/articles/lab-and-field-data-differences
@@ -3036,9 +3036,9 @@ sources:
     topics: [verification, reward_hacking, benchmark, evaluation, ci_gate]
     status: reference
     intake: found
-    found_via: [ART-061, ART-064, ART-065]
+    found_via: [ART-061, ART-064, ART-065, ART-072]
     use_when: "テストを合格条件の門にすると決める前に、テスト自体を書き換える経路がどれだけ使われるかを確かめる時"
-    derived: [foundation/incremental-feature-drift/README.md, foundation/review-design/README.md, foundation/rewrite-equivalence/README.md, knowledge/reading-guide.md]
+    derived: [foundation/incremental-feature-drift/README.md, foundation/review-design/README.md, foundation/rewrite-equivalence/README.md, foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
   - id: REF-250
     title: "CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion"
     url: https://arxiv.org/abs/2310.11248
@@ -3619,3 +3619,62 @@ sources:
     found_via: [ART-071]
     use_when: "自分でエージェントを組むとき、機能の切り替えを前方一致を壊さない形へ寄せる設計例が要る時"
     derived: [foundation/prompt-cache-prefix/README.md, knowledge/reading-guide.md]
+  - id: ART-072
+    title: AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策
+    url: https://news.yahoo.co.jp/articles/a8ee30c71cd0269a91cdb089c85cdd6a2df51763
+    published_at: 2026-12-15
+    topics: [verification, testing, coding_agents, agent_orchestration, reward_hacking]
+    status: reference
+    intake: shared
+    use_when: "エージェントが書いたテストの緑をどこまで信じるかを考え始めた時の入口（数値と対策の根拠は一次情報で確かめる）"
+    derived: [foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
+  - id: REF-299
+    title: "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding"
+    url: https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding
+    published_at: 2026-12-12
+    topics: [verification, testing, mutation_testing, held_out_tests, coding_agents, agent_orchestration]
+    status: reference
+    intake: found
+    found_via: [ART-072]
+    use_when: "実装とテストを同じエージェントに書かせた構成を評価する時、伏せた正解・取り置いた改変・構成ごとの比較という測り方の形を確かめる時"
+    derived: [foundation/agent-report-handoff/README.md, foundation/change-intake-gate/README.md, foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
+  - id: REF-300
+    title: swarm-coordinator (GoogleCloudLabs/swarm-coordinator)
+    url: https://github.com/GoogleCloudLabs/swarm-coordinator
+    published_at: null
+    topics: [agent_orchestration, coding_agents, verification, tooling]
+    status: reference
+    intake: found
+    found_via: [ART-072]
+    use_when: "公開された構成を自分の環境で動かせるか判断する時（対応環境・公式かどうか・何が含まれていないかを先に見る）"
+    derived: [foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
+  - id: REF-301
+    title: "Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate with Their Effectiveness? (Replicability Study)"
+    url: https://arxiv.org/abs/2607.22880
+    published_at: 2026-07-24
+    topics: [testing, mutation_testing, evaluation, measurement, verification]
+    status: reference
+    intake: found
+    found_via: [ART-072]
+    use_when: "テスト側の指標（被覆率・改変を落とせた割合）を品質の達成度として掲げる前に、その指標が効く文脈かを確かめる時"
+    derived: [foundation/change-intake-gate/README.md, foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
+  - id: REF-302
+    title: Does mutation testing improve testing practices?
+    url: https://arxiv.org/abs/2103.07189
+    published_at: 2021-03-12
+    topics: [testing, mutation_testing, measurement, verification, ci_gate]
+    status: reference
+    intake: found
+    found_via: [ART-072]
+    use_when: "ミューテーションテストを実際の開発の流れへ載せると決めた時、出す件数をどう絞るかの前例が要る時"
+    derived: [foundation/change-intake-gate/README.md, foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
+  - id: REF-303
+    title: "Rethinking Verification for LLM Code Generation: From Generation to Testing"
+    url: https://arxiv.org/abs/2507.06920
+    published_at: 2025-07-09
+    topics: [testing, evaluation, benchmarks, verification, code_generation]
+    status: reference
+    intake: found
+    found_via: [ART-072]
+    use_when: "「テストを通った」という評価結果を読む時、その評価セットのテストがどれだけ細かい誤りを落とせるのかを疑う必要がある時"
+    derived: [foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
