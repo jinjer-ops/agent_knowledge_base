@@ -4,9 +4,9 @@ title: Reading guide for registered sources
 type: reading-guide
 status: active
 created_at: 2026-09-02
-updated_at: 2026-12-17
+updated_at: 2026-12-19
 owners: [knowledge-stewards]
-source_ids: [ART-001, ART-002, ART-003, ART-004, ART-005, ART-006, ART-007, ART-008, ART-009, ART-010, ART-011, ART-012, ART-013, ART-014, ART-015, ART-016, ART-017, ART-018, ART-019, ART-020, ART-021, ART-022, ART-023, ART-024, ART-025, ART-026, ART-027, ART-028, ART-029, ART-030, REF-001, REF-002, REF-003, REF-004, REF-005, REF-006, REF-007, REF-008, REF-009, REF-010, REF-011, REF-012, REF-013, REF-014, REF-015, REF-016, REF-017, REF-018, REF-019, REF-020, REF-021, REF-022, REF-023, REF-024, REF-025, REF-026, REF-027, REF-028, REF-029, REF-030, REF-031, REF-032, REF-033, REF-034, REF-035, REF-036, REF-037, REF-038, REF-039, REF-040, REF-041, REF-042, REF-043, REF-044, REF-045, REF-046, REF-047, REF-048, REF-049, REF-050, REF-051, REF-052, REF-053, REF-054, REF-055, REF-056, REF-057, ART-031, REF-058, ART-032, REF-059, REF-060, REF-061, REF-062, ART-033, REF-063, REF-064, REF-065, REF-066, ART-034, REF-067, REF-068, REF-069, ART-035, REF-070, REF-071, REF-072, REF-073, REF-074, REF-075, REF-076, REF-077, REF-078, ART-036, REF-079, REF-080, REF-081, REF-082, ART-037, REF-083, REF-084, REF-085, REF-086, ART-038, REF-087, REF-088, REF-089, REF-090, REF-091, ART-039, REF-092, REF-093, REF-094, REF-095, ART-040, REF-096, REF-097, REF-098, REF-099, REF-100, REF-101, REF-102, REF-103, REF-104, REF-105, REF-106, REF-107, ART-041, REF-108, REF-109, REF-110, REF-111, REF-112, ART-042, REF-113, REF-114, REF-115, REF-116, ART-043, REF-117, REF-118, REF-119, ART-044, REF-120, REF-121, REF-122, REF-123, REF-124, REF-125, REF-126, REF-127, REF-128, REF-129, REF-130, REF-131, REF-132, ART-045, REF-133, REF-134, REF-135, REF-136, REF-137, REF-138, REF-139, REF-140, REF-141, REF-142, REF-143, REF-144, REF-145, REF-146, REF-147, REF-148, REF-149, REF-150, REF-151, REF-152, REF-153, ART-046, REF-154, REF-155, REF-156, REF-157, REF-158, REF-159, REF-160, REF-161, ART-047, REF-162, REF-163, REF-164, REF-165, REF-166, REF-167, ART-048, REF-168, REF-169, REF-170, REF-171, REF-172, REF-173, REF-174, ART-049, REF-175, REF-176, REF-177, REF-178, REF-179, REF-180, REF-181, REF-182, REF-183, REF-184, REF-185, REF-186, REF-187, REF-188, REF-189, REF-190, REF-191, ART-050, REF-192, REF-193, REF-194, REF-195, REF-196, REF-197, ART-051, REF-198, REF-199, REF-200, REF-201, ART-052, REF-202, REF-203, REF-204, REF-205, REF-206, ART-053, REF-207, REF-208, REF-209, REF-210, REF-211, REF-212, REF-213, REF-214, ART-054, REF-215, REF-216, REF-217, REF-218, REF-219, ART-055, REF-220, REF-221, REF-222, REF-223, REF-224, ART-056, REF-225, REF-226, ART-057, REF-227, REF-228, REF-229, ART-058, REF-230, REF-231, REF-232, REF-233, ART-059, REF-234, REF-235, REF-236, REF-237, REF-238, REF-239, REF-240, ART-060, REF-241, REF-242, REF-243, REF-244, REF-245, REF-246, REF-247, ART-061, REF-248, REF-249, REF-250, REF-251, ART-062, REF-252, REF-253, REF-254, REF-255, ART-063, REF-256, REF-257, REF-258, REF-259, ART-064, REF-260, REF-261, REF-262, REF-263, REF-264, ART-065, REF-265, REF-266, REF-267, REF-268, REF-269, ART-066, REF-270, REF-271, REF-272, REF-273, REF-274, REF-275, ART-067, REF-276, REF-277, REF-278, REF-279, ART-068, REF-280, REF-281, REF-282, REF-283, ART-069, REF-284, REF-285, REF-286, REF-287, REF-288, REF-289, ART-070, REF-290, REF-291, REF-292, REF-293, ART-071, REF-294, REF-295, REF-296, REF-297, REF-298, ART-072, REF-299, REF-300, REF-301, REF-302, REF-303]
+source_ids: [ART-001, ART-002, ART-003, ART-004, ART-005, ART-006, ART-007, ART-008, ART-009, ART-010, ART-011, ART-012, ART-013, ART-014, ART-015, ART-016, ART-017, ART-018, ART-019, ART-020, ART-021, ART-022, ART-023, ART-024, ART-025, ART-026, ART-027, ART-028, ART-029, ART-030, REF-001, REF-002, REF-003, REF-004, REF-005, REF-006, REF-007, REF-008, REF-009, REF-010, REF-011, REF-012, REF-013, REF-014, REF-015, REF-016, REF-017, REF-018, REF-019, REF-020, REF-021, REF-022, REF-023, REF-024, REF-025, REF-026, REF-027, REF-028, REF-029, REF-030, REF-031, REF-032, REF-033, REF-034, REF-035, REF-036, REF-037, REF-038, REF-039, REF-040, REF-041, REF-042, REF-043, REF-044, REF-045, REF-046, REF-047, REF-048, REF-049, REF-050, REF-051, REF-052, REF-053, REF-054, REF-055, REF-056, REF-057, ART-031, REF-058, ART-032, REF-059, REF-060, REF-061, REF-062, ART-033, REF-063, REF-064, REF-065, REF-066, ART-034, REF-067, REF-068, REF-069, ART-035, REF-070, REF-071, REF-072, REF-073, REF-074, REF-075, REF-076, REF-077, REF-078, ART-036, REF-079, REF-080, REF-081, REF-082, ART-037, REF-083, REF-084, REF-085, REF-086, ART-038, REF-087, REF-088, REF-089, REF-090, REF-091, ART-039, REF-092, REF-093, REF-094, REF-095, ART-040, REF-096, REF-097, REF-098, REF-099, REF-100, REF-101, REF-102, REF-103, REF-104, REF-105, REF-106, REF-107, ART-041, REF-108, REF-109, REF-110, REF-111, REF-112, ART-042, REF-113, REF-114, REF-115, REF-116, ART-043, REF-117, REF-118, REF-119, ART-044, REF-120, REF-121, REF-122, REF-123, REF-124, REF-125, REF-126, REF-127, REF-128, REF-129, REF-130, REF-131, REF-132, ART-045, REF-133, REF-134, REF-135, REF-136, REF-137, REF-138, REF-139, REF-140, REF-141, REF-142, REF-143, REF-144, REF-145, REF-146, REF-147, REF-148, REF-149, REF-150, REF-151, REF-152, REF-153, ART-046, REF-154, REF-155, REF-156, REF-157, REF-158, REF-159, REF-160, REF-161, ART-047, REF-162, REF-163, REF-164, REF-165, REF-166, REF-167, ART-048, REF-168, REF-169, REF-170, REF-171, REF-172, REF-173, REF-174, ART-049, REF-175, REF-176, REF-177, REF-178, REF-179, REF-180, REF-181, REF-182, REF-183, REF-184, REF-185, REF-186, REF-187, REF-188, REF-189, REF-190, REF-191, ART-050, REF-192, REF-193, REF-194, REF-195, REF-196, REF-197, ART-051, REF-198, REF-199, REF-200, REF-201, ART-052, REF-202, REF-203, REF-204, REF-205, REF-206, ART-053, REF-207, REF-208, REF-209, REF-210, REF-211, REF-212, REF-213, REF-214, ART-054, REF-215, REF-216, REF-217, REF-218, REF-219, ART-055, REF-220, REF-221, REF-222, REF-223, REF-224, ART-056, REF-225, REF-226, ART-057, REF-227, REF-228, REF-229, ART-058, REF-230, REF-231, REF-232, REF-233, ART-059, REF-234, REF-235, REF-236, REF-237, REF-238, REF-239, REF-240, ART-060, REF-241, REF-242, REF-243, REF-244, REF-245, REF-246, REF-247, ART-061, REF-248, REF-249, REF-250, REF-251, ART-062, REF-252, REF-253, REF-254, REF-255, ART-063, REF-256, REF-257, REF-258, REF-259, ART-064, REF-260, REF-261, REF-262, REF-263, REF-264, ART-065, REF-265, REF-266, REF-267, REF-268, REF-269, ART-066, REF-270, REF-271, REF-272, REF-273, REF-274, REF-275, ART-067, REF-276, REF-277, REF-278, REF-279, ART-068, REF-280, REF-281, REF-282, REF-283, ART-069, REF-284, REF-285, REF-286, REF-287, REF-288, REF-289, ART-070, REF-290, REF-291, REF-292, REF-293, ART-071, REF-294, REF-295, REF-296, REF-297, REF-298, ART-072, REF-299, REF-300, REF-301, REF-302, REF-303, ART-073, REF-304, REF-305, REF-306]
 tags: [knowledge, reading-guide, sources]
 ---
 
@@ -3437,12 +3437,48 @@ tags: [knowledge, reading-guide, sources]
 - **得られる示唆**: `REF-299` がエージェントの構成で観測したことと同じ向きが、エージェントを抜きにしたベンチマークの側でも出ている、という独立した裏付けです。採ったのはその 1 点だけで、提案手法は採っていません。限界は、対象が競技プログラミング形式の課題で、業務のコードとは仕様の曖昧さも依存関係も違うこと。
 - **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/test-adequacy-evidence/README.md](../foundation/test-adequacy-evidence/README.md)（未検証）。
 
+### ART-073 AI のチームを「階層か自律分散か」で考え始めた入口
+
+- **URL**: <https://zenn.dev/counterworks/articles/ai-team-hierarchy-or-teal>
+- **記事種別**: 個人の実践記録（2026-12-18 公開、本文確認済み）
+- **現在の扱い**: `reference`（確認日 2026-12-19。入口として保持）
+- **何が書かれているか**: 料金と性能の違うモデルを組み合わせてプロジェクトごとに小さなチームを組む自作の仕組みについて、人のチーム組織論（階層型 / 自律分散型）のどちらが当てはまるかを論じた記事です。構成は指揮役 1 名・複数のワーカー・機械的な関門（テスト、lint）で、結論は「チーム内は階層型、チーム間は自律分散型」。3 週間ほどの本運用で、PR 1 本あたりの人の介入回数と費用の前後を自己申告で報告しています。中心の主張は「完了条件・制約・手順・判断方針の言語化が委任の品質を決める」です。
+- **得られる示唆**: 問いの立て方（分けた先に誰を置くか）が良い入口でした。ただし**代表にはしていません**。対照が無く 1 組織の自己申告であることに加えて、報告された構成には**指揮役と機械的関門の両方**が含まれており、どちらが効いたのかが分離されていないからです。そしてこの分離こそが、対にした実験で測られています（`REF-304`）。人の組織の語彙をそのまま持ち込むと、測られている条件と対応しなくなる点も、この記事を読んで初めて具体的に分かりました。削減の幅は手引きへ移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/agent-team-authority/README.md](../foundation/agent-team-authority/README.md)（未検証）。
+
+### REF-304 上位の役は「確かめられるとき」に元が取れ、「意見を言うだけ」なら負債になる
+
+- **URL**: <https://arxiv.org/abs/2609.14767>
+- **記事種別**: 対にした実験の論文（2026-09-13 投稿、査読前）
+- **現在の扱い**: `reference`（確認日 2026-12-19。この領域で最も直接の測定）
+- **何が書かれているか**: エージェントの数、役割、指示、道具、モデル、データをすべて固定し、「上位の役がワーカーの出力を却下してやり直させられるか」という**1 本のつながりだけ**を変えた対の実験です。答えの定まらない作業（調査報告の作成）を 43 製品分、各構成 1 回ずつ計 86 回流し、複数モデルの判定と決定的な仕様照合の両方で採点しています。結果は、**権限を持たない構成の方が有用性（d = 0.42、p = .009）と文章の明確さ（d = 0.34、p = .030）で高く**、仕様の機械判定は両方とも天井。階層側は曖昧な言い回しが 53% 多く、差し戻しを 1 周回すごとに明確さが 0.14 下がり、上位の層のぶんトークンが 51.5% 多いのに品質の見返りがありません。初稿どうしは区別できず、差は差し戻しの中で開きます。
+- **得られる示唆**: 「指揮役を置くか」を**基準の種類の問題**に置き換えられる、という点が中心です。要約の最後の一文（上位の役は確かめられるなら元が取れ、意見を述べることしかできないなら負債になる）が、そのまま判断の条件になります。送信記事（`ART-073`）の構成で効いていたのが指揮役ではなく機械的関門の側だった可能性を、この実験が具体的に示します。限界は、査読前であること、対象が 1 種類の作業であること、そして「答えの定まる作業では権限が効く」という但し書き自体はこの実験で直接測られていないこと。効果量とトークンの割合は手引きへ移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/agent-team-authority/README.md](../foundation/agent-team-authority/README.md)、[../foundation/review-design/README.md](../foundation/review-design/README.md)、[../foundation/subagent-fold-boundary/README.md](../foundation/subagent-fold-boundary/README.md)（いずれも未検証）。
+
+### REF-305 単独のモデルが強くなるほど、協調の利得は消えていく
+
+- **URL**: <https://www.nature.com/articles/s42256-026-01268-y>
+- **記事種別**: 査読付き論文（Nature Machine Intelligence 8 巻 1157–1172 ページ、2026-07-24）
+- **現在の扱い**: `reference`（確認日 2026-12-19。構成の前に置く条件）
+- **何が書かれているか**: 6 つのベンチマーク、5 つの構成（単独エージェントと 4 種のマルチエージェント）、3 つのモデル系統にわたる 260 の構成を対照して評価し、協調が効くか害になるかを予測する枠組みを立てたものです。中心の結論は、**強い単独エージェントは協調の利得を追い越す**こと。協調が助けになるか負担になるかを分ける能力の閾値を立て、検証に使った構成の 94% で当たったと報告しています。道具を多用する作業では、マルチエージェント構成は追加の負荷の方が目立ちます。
+- **得られる示唆**: **構成の形を比べる前に置く条件**がここにあります。同じ分け方が、モデルを上げた後には損になりえるので、分ける決定はその時のモデルに相対的なものとして扱い、世代が変わったら見直します。限界は、対象がベンチマークの課題で日々の開発作業ではないこと。閾値の値は移していません。なお**同じ研究の査読前版が別のタイトルで公開されています**が、同じ発表なので独立した根拠としては数えず、査読済みのこちらだけを登録しています。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/agent-team-authority/README.md](../foundation/agent-team-authority/README.md)、[../foundation/subagent-fold-boundary/README.md](../foundation/subagent-fold-boundary/README.md)（いずれも未検証）。
+
+### REF-306 効いているのは権限ではなく、判定が作った側から独立していること
+
+- **URL**: <https://arxiv.org/abs/2606.01490>
+- **記事種別**: 対照実験の論文（2026-05-31 投稿、査読前）
+- **現在の扱い**: `reference`（確認日 2026-12-19。`REF-304` と逆向きに見える測定）
+- **何が書かれているか**: 権限・役割・動的さの 3 因子で 12 のトポロジーを作り、難度の違う 8 つの設計課題で各 5 回、計 520 回流した実験です。採点は 3 系統のモデルによる 12 次元の評価です。最上位は**集中した権限を持ち、構造として敵対的な批評を置いた構成**で、次点が**別系統のモデルによる相互レビュー**。並列に作らせて後からマージする形は最下位でした。著者は、判定者どうしの食い違いが大きいことと、**トポロジーの違いが説明する分散は小さく、残りの大半が課題の難度と実行ごとの揺らぎであること**も書いています。
+- **得られる示唆**: 表面上は `REF-304` と逆ですが、上位に来た 2 つの共通点は**権限の有無ではなく判定の独立性**です。この読み方は、評価役のモデルが自分の出力に高い点を付けるという測定（`REF-094`）と整合します。順位表を「この形が良い」と読まず「何が効いているか」で読む、という扱いにしました。もう 1 つの収穫は、**構成を変えて測るなら実行ごとの揺らぎと区別できる回数が要る**という但し書きです。限界は、査読前であることと、判定がモデルによるものであること。順位も点数も手引きへ移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/agent-team-authority/README.md](../foundation/agent-team-authority/README.md)（未検証）。
+
 ---
 
 ## 台帳との関係
 
 このガイドは [sources/articles.yml](sources/articles.yml) の `status` をそのまま反映し、各カードには status を支える「採用・実験の裏付け」だけを書きます。
 
-台帳の `derived` は別の役割です。source ID を宣言している現存文書の**完全な逆引き**であり、ある source に関連する文書を全て引くための索引です。このガイド自身も全 375 source を要約する関連文書なので、全 source の `derived` に含まれます。`derived` の件数は status の根拠にはなりません。
+台帳の `derived` は別の役割です。source ID を宣言している現存文書の**完全な逆引き**であり、ある source に関連する文書を全て引くための索引です。このガイド自身も全 379 source を要約する関連文書なので、全 source の `derived` に含まれます。`derived` の件数は status の根拠にはなりません。
 
-現在の内訳は `adopted` 8件、`experiment` 0件、`reference` 367件です。source を `adopted` や `experiment` へ移すには、裏付けとなる文書（`experiment` の場合は用途・入力・安全境界・検証方法・終了条件を書いた charter）を先に作ります。追加の手順は [../docs/contribution.md](../docs/contribution.md) にあります。
+現在の内訳は `adopted` 8件、`experiment` 0件、`reference` 371件です。source を `adopted` や `experiment` へ移すには、裏付けとなる文書（`experiment` の場合は用途・入力・安全境界・検証方法・終了条件を書いた charter）を先に作ります。追加の手順は [../docs/contribution.md](../docs/contribution.md) にあります。
