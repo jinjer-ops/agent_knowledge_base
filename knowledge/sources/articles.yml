@@ -472,9 +472,9 @@ sources:
     topics: [subagents, context_management, delegation, claude_code]
     status: reference
     intake: found
-    found_via: [ART-023, ART-028, ART-029, ART-062]
+    found_via: [ART-023, ART-028, ART-029, ART-062, ART-073]
     use_when: "重い作業を別の文脈へ分離する手段が製品側にあるか、モデルを個別に指定できるかを確認する時"
-    derived: [foundation/claude-code/README.md, foundation/heavy-read-delegation/README.md, foundation/model-tier-selection/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+    derived: [foundation/agent-team-authority/README.md, foundation/claude-code/README.md, foundation/heavy-read-delegation/README.md, foundation/model-tier-selection/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
   - id: ART-025
     title: Claude Codeでトークンを消費する4つの設定と対処法
     url: https://news.yahoo.co.jp/articles/0abb4856706e3274dd5d1c6394ca819a96c28712?page=1
@@ -1288,9 +1288,9 @@ sources:
     topics: [evaluation, reliability, verification, quality_gates]
     status: reference
     intake: found
-    found_via: [ART-039, ART-062]
+    found_via: [ART-039, ART-062, ART-073]
     use_when: "直したものを同じモデルに判定させる構成を置く前に、その判定がどちらへ偏るかを確かめる時"
-    derived: [foundation/generated-prose-style/README.md, foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+    derived: [foundation/agent-team-authority/README.md, foundation/generated-prose-style/README.md, foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
   - id: REF-095
     title: ISO plain language standard (Plain Language Association International)
     url: https://plainlanguage.com/what-is-plain-language/iso-plain-language-standard/
@@ -3075,9 +3075,9 @@ sources:
     topics: [agent_design, subagents, skills, context_management, evaluation]
     status: reference
     intake: found
-    found_via: [ART-062]
+    found_via: [ART-062, ART-073]
     use_when: "サブエージェントを残すか畳み込むかの条件と、評価セットを先に作る移行の順序を確認する時"
-    derived: [foundation/claude-code/README.md, foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+    derived: [foundation/agent-team-authority/README.md, foundation/claude-code/README.md, foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
   - id: REF-253
     title: How we built our multi-agent research system
     url: https://www.anthropic.com/research/multi-agent-research-system
@@ -3085,9 +3085,9 @@ sources:
     topics: [agent_orchestration, subagents, evaluation, cost, agent_design]
     status: reference
     intake: found
-    found_via: [ART-062, ART-066]
+    found_via: [ART-062, ART-066, ART-073]
     use_when: "分けた構成が単一の構成を上回る条件と、その構成が払うトークンの桁を確かめる時"
-    derived: [foundation/cross-vendor-agent-cli/README.md, foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+    derived: [foundation/agent-team-authority/README.md, foundation/cross-vendor-agent-cli/README.md, foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
   - id: REF-254
     title: Don't Build Multi-Agents
     url: https://cognition.com/blog/dont-build-multi-agents
@@ -3105,9 +3105,9 @@ sources:
     topics: [agent_orchestration, subagents, evaluation, verification, failure_analysis]
     status: reference
     intake: found
-    found_via: [ART-062]
+    found_via: [ART-062, ART-073]
     use_when: "役割を分けた構成の失敗がどの層から来るかを、実際の軌跡の分類で確かめる時"
-    derived: [foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+    derived: [foundation/agent-team-authority/README.md, foundation/skill-authoring/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
   - id: ART-063
     title: 再学習なしで正答率6倍　マサチューセッツ工科大学が実証した「AIがAIを直接直す」新手法
     url: https://www.itmedia.co.jp/business/spv/2611/13/news038.html
@@ -3678,3 +3678,42 @@ sources:
     found_via: [ART-072]
     use_when: "「テストを通った」という評価結果を読む時、その評価セットのテストがどれだけ細かい誤りを落とせるのかを疑う必要がある時"
     derived: [foundation/test-adequacy-evidence/README.md, knowledge/reading-guide.md]
+  - id: ART-073
+    title: AIを組織にする ─ ヒエラルキーかティールか（llm-workerの実践）
+    url: https://zenn.dev/counterworks/articles/ai-team-hierarchy-or-teal
+    published_at: 2026-12-18
+    topics: [agent_orchestration, coding_agents, delegation, team_design, cost]
+    status: reference
+    intake: shared
+    use_when: "複数のエージェントをチームとして束ねようとした時の入口（指揮系統の損得は一次情報と測定で確かめる）"
+    derived: [foundation/agent-team-authority/README.md, knowledge/reading-guide.md]
+  - id: REF-304
+    title: "Loop-Back Authority in LLM Agent Teams: A Paired Experiment on Flat and Hierarchical Coordination"
+    url: https://arxiv.org/abs/2609.14767
+    published_at: 2026-09-13
+    topics: [agent_orchestration, evaluation, measurement, verification, team_design]
+    status: reference
+    intake: found
+    found_via: [ART-073]
+    use_when: "上位のエージェントに差し戻しの権限を持たせるか決める時、その権限が何を根拠に差し戻すのかで損得が反転することを確かめる時"
+    derived: [foundation/agent-team-authority/README.md, foundation/review-design/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+  - id: REF-305
+    title: Capable language models can outgrow the benefits of collaboration
+    url: https://www.nature.com/articles/s42256-026-01268-y
+    published_at: 2026-07-24
+    topics: [agent_orchestration, evaluation, measurement, model_capability, team_design]
+    status: reference
+    intake: found
+    found_via: [ART-073]
+    use_when: "エージェントを複数立てる構成を検討する時、その前に単独のモデルで足りるかどうかの条件を確かめる時"
+    derived: [foundation/agent-team-authority/README.md, foundation/subagent-fold-boundary/README.md, knowledge/reading-guide.md]
+  - id: REF-306
+    title: "LLM Consortium for Software Design Refinement: A Controlled Experiment on Multi-Agent Collaboration Topologies"
+    url: https://arxiv.org/abs/2606.01490
+    published_at: 2026-05-31
+    topics: [agent_orchestration, evaluation, measurement, review, team_design]
+    status: reference
+    intake: found
+    found_via: [ART-073]
+    use_when: "どの構成が良いかを比べた報告を読む時、順位よりも何が効いているか（権限か、判定の独立性か）を切り分ける時"
+    derived: [foundation/agent-team-authority/README.md, knowledge/reading-guide.md]

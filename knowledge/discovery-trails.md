@@ -740,6 +740,19 @@ tags: [knowledge, sources, discovery]
   - REF-302 Does mutation testing improve testing practices? <https://arxiv.org/abs/2103.07189>（`reference`）
   - REF-303 Rethinking Verification for LLM Code Generation: From Generation to Testing <https://arxiv.org/abs/2507.06920>（`reference`）
 
+### ART-073 AIを組織にする ─ ヒエラルキーかティールか（llm-workerの実践）
+
+- 共有した URL: <https://zenn.dev/counterworks/articles/ai-team-hierarchy-or-teal>
+- 見つけて使った資料:
+  - REF-026 Subagents (Claude Code) <https://code.claude.com/docs/en/sub-agents>（`reference`）
+  - REF-094 LLM Evaluators Recognize and Favor Their Own Generations <https://proceedings.neurips.cc/paper_files/paper/2024/file/7f1f0218e45f5414c79c0679633e47bc-Paper-Conference.pdf>（`reference`）
+  - REF-252 Building agents: When to fold subagents into your main agent loop <https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop>（`reference`）
+  - REF-253 How we built our multi-agent research system <https://www.anthropic.com/research/multi-agent-research-system>（`reference`）
+  - REF-255 Why Do Multi-Agent LLM Systems Fail? <https://arxiv.org/abs/2503.13657>（`reference`）
+  - REF-304 Loop-Back Authority in LLM Agent Teams: A Paired Experiment on Flat and Hierarchical Coordination <https://arxiv.org/abs/2609.14767>（`reference`）
+  - REF-305 Capable language models can outgrow the benefits of collaboration <https://www.nature.com/articles/s42256-026-01268-y>（`reference`）
+  - REF-306 LLM Consortium for Software Design Refinement: A Controlled Experiment on Multi-Agent Collaboration Topologies <https://arxiv.org/abs/2606.01490>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>

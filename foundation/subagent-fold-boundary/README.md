@@ -4,9 +4,9 @@ title: Deciding whether a role becomes a subagent or folds into one loop
 type: foundation-guide
 status: draft
 created_at: 2026-11-16
-updated_at: 2026-11-30
+updated_at: 2026-12-19
 owners: [knowledge-stewards]
-source_ids: [ART-062, REF-014, REF-016, REF-026, REF-094, REF-225, REF-252, REF-253, REF-254, REF-255, REF-270, REF-273]
+source_ids: [ART-062, REF-014, REF-016, REF-026, REF-094, REF-225, REF-252, REF-253, REF-254, REF-255, REF-270, REF-273, REF-304, REF-305]
 tags: [agent-design, subagents, skills, context-management, verification]
 ---
 
@@ -24,6 +24,8 @@ tags: [agent-design, subagents, skills, context-management, verification]
 [../plan-handoff/](../plan-handoff/)、何周分を人の確認なしで回させるかは
 [../autonomous-loop-delegation/](../autonomous-loop-delegation/)、出てきた結論を人が受け取る形は
 [../agent-report-handoff/](../agent-report-handoff/) にあります。ここは「**役割を分けること自体の損得**」だけを扱います。
+分けると決めた後、その上に**差し戻す役を置くか**は別の決定です。そちらは
+[../agent-team-authority/](../agent-team-authority/) にあります。
 
 skill の書き方そのものは [../skill-authoring/](../skill-authoring/)、置き場所の表は
 [../claude-code/README.md](../claude-code/README.md) にあります。
@@ -48,6 +50,16 @@ skill の書き方そのものは [../skill-authoring/](../skill-authoring/)、�
 
 片方だけを読むと設計を誤ります。新しい方だけを読むと、測られている勝ちパターンを捨てることになり、
 古い方だけを読むと、勝ちパターンの外側まで同じ構成を広げることになります。
+
+### 条件の手前に、モデルの能力がある
+
+この 2 条件は構成の話ですが、その手前に**今使っているモデルで単独では足りないのか**という条件が
+あります。査読済みの対照評価（`REF-305`）は、6 つのベンチマークにわたる 260 の構成を比べ、
+**単独のエージェントが強くなるほど協調の利得は消えていく**ことと、協調が効くか害になるかを
+分ける能力の閾値が立つことを報告しています。
+
+つまり、同じ分け方が、モデルを上げた後には損になりえます。分ける決定は**その時のモデルに対して
+相対的**なので、モデルの世代が変わったら一度見直します。
 
 ## 残してよい条件
 
@@ -161,6 +173,10 @@ skill の書き方と常時の費用は [../skill-authoring/](../skill-authoring
 4. **複数回流して比べる。** 1 回の結果では揺らぎと区別できません。畳んだ版で落ちた項目があれば、
    それが 1 つ目の条件（測れる劣化）の実体です。そこだけ残します。
 5. **残したものには戻り値の形を書く。** 確かめ直せるものを返させ、止まり方を決めます。
+6. **上に差し戻す役を置くかを、別に決める。** 上の 4 条件を満たして分けたことは、
+   その上へ指揮役を置く理由にはなりません。置くかどうかは、その役が差し戻しに使う基準を
+   機械で判定できるかで決まります（`REF-304`）。判断の型は
+   [../agent-team-authority/](../agent-team-authority/) にあります。
 
 ## 限界
 
@@ -175,5 +191,9 @@ skill の書き方と常時の費用は [../skill-authoring/](../skill-authoring
 - `REF-016` は査読前の単一のベンチマークです。数値ではなく向きだけを採っています。
 - 入口の記事（`ART-062`）は**本文を確認できていません**。確認できたのは、公開されている説明の範囲で
   上の一次情報の解説であることだけで、記事固有の主張は採っていません。
+- `REF-305` は査読済みですが、対象はベンチマークの課題です。採ったのは「単独の能力が上がると
+  協調の利得が消える」という向きだけで、閾値の値は移していません。
+- `REF-304` は査読前で、対象は 1 種類の作業です。ここでは「分ける決定と、上に置く決定が
+  別である」という 1 点だけに使っています。
 - この環境では、評価セットを作って畳み込みの前後を比べたことが一度もありません。
   そのため常時効く指示（rule）にも hook にもしていません。
