@@ -4,7 +4,7 @@ title: Deciding what has to run locally when material must not leave
 type: foundation-guide
 status: draft
 created_at: 2026-10-07
-updated_at: 2026-12-07
+updated_at: 2026-12-25
 owners: [knowledge-stewards]
 source_ids: [ART-005, ART-009, REF-083, REF-084, REF-099, REF-103, REF-104, REF-105, REF-106, REF-107, REF-245, REF-246]
 tags: [data-boundary, local-models, rag, embeddings, privacy, security, context]
@@ -30,6 +30,7 @@ tags: [data-boundary, local-models, rag, embeddings, privacy, security, context]
 | [../review-design/](../review-design/) | 費用・品質 | 判断そのものを別のモデルへ回してよいか |
 | [../retrieval-structure-decision/](../retrieval-structure-decision/) | 構成 | 事前に索引を作るか、その場で探すか |
 | [../local-stack-refresh/](../local-stack-refresh/) | 速度 | 速くなるという話が、どの層の話か |
+| [../local-model-serving-access/](../local-model-serving-access/) | 公開 | 置いたものを、自分以外へ開いてよいか |
 | ここ | **制約** | **置き場所が、選ぶ前から決まっているか** |
 
 ## まず、「外へ出さない」を手元で動かすことと同じにしない
@@ -155,6 +156,10 @@ tags: [data-boundary, local-models, rag, embeddings, privacy, security, context]
 3. **開くなら、前段に認証を置いたか。** 提供元の推奨も前段に置く方式ですが、走査した側は
    「推奨しても実際には行われていない」と指摘しています（`REF-105`）。推奨が無効という話では
    なく、**既定では守られない**ことを運用の前提にします。
+   そして**置いただけでは足りません。** 前段を通らずに届く経路が残っていれば、前段は
+   飾りになります。開くと決めたなら、そこから先は
+   [../local-model-serving-access/](../local-model-serving-access/) で、前段を迂回できないことと、
+   後ろ側がそのトークンを検証できるかを分けて確かめます。
 
 ## 手元で動かすと、黙って壊れる場所がある
 
