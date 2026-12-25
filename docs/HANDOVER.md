@@ -4,7 +4,7 @@ title: Agent knowledge base handover
 type: handover
 status: active
 created_at: 2026-09-01
-updated_at: 2026-11-05
+updated_at: 2026-12-25
 owners: [knowledge-stewards]
 tags: [handover, knowledge, foundation]
 ---
@@ -17,11 +17,11 @@ This repository is the single entry point for reusable agent-environment guidanc
 
 Acceptance criteria: a new reader can identify the three areas from the README, apply a generic Claude Code starter without overwriting local settings, find every supplied article through the reading guide, and tell from the registry whether a source is adopted or kept only for reference.
 
-## Current state — 2026-12-19
+## Current state — 2026-12-25
 
-Sources: 379 records in `knowledge/sources/articles.yml`, made up of 73 article records (`ART-001`–`ART-073`) and 306 official or reference records (`REF-001`–`REF-306`). Current status split: 8 `adopted`, 371 `reference`, 0 `experiment`.
+Sources: 385 records in `knowledge/sources/articles.yml`, made up of 74 article records (`ART-001`–`ART-074`) and 311 official or reference records (`REF-001`–`REF-311`). Current status split: 8 `adopted`, 377 `reference`, 0 `experiment`.
 
-Human entry point: `knowledge/reading-guide.md` holds one Japanese card per source, 379 cards in total, covering what each URL says, what it implies here, its current status, and the evidence that supports that status. `ART-013` is adopted only for the general automation-safety principle in `foundation/README.md`; its reported figures are not treated as local verification, and a re-check on 2026-10-06 found the article is member-gated past the second page, so the card records that the earlier full read could not be repeated and that the judgement now rests on the primary sources `REF-049`–`REF-057`. A later page of that article carries its own URL; it is covered by the same `ART-013` card rather than a second source record, since one article gets one ID.
+Human entry point: `knowledge/reading-guide.md` holds one Japanese card per source, 385 cards in total, covering what each URL says, what it implies here, its current status, and the evidence that supports that status. `ART-013` is adopted only for the general automation-safety principle in `foundation/README.md`; its reported figures are not treated as local verification, and a re-check on 2026-10-06 found the article is member-gated past the second page, so the card records that the earlier full read could not be repeated and that the judgement now rests on the primary sources `REF-049`–`REF-057`. A later page of that article carries its own URL; it is covered by the same `ART-013` card rather than a second source record, since one article gets one ID.
 
 Machine entry point: `knowledge/sources/articles.yml` is canonical for source IDs and URLs. Its `derived` field is the complete reverse index of the documents that declare a source in `source_ids`, so a reader can list every related document from the registry alone. `derived` is an index of related documents; it is not the basis for status.
 

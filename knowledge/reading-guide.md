@@ -4,9 +4,9 @@ title: Reading guide for registered sources
 type: reading-guide
 status: active
 created_at: 2026-09-02
-updated_at: 2026-12-19
+updated_at: 2026-12-25
 owners: [knowledge-stewards]
-source_ids: [ART-001, ART-002, ART-003, ART-004, ART-005, ART-006, ART-007, ART-008, ART-009, ART-010, ART-011, ART-012, ART-013, ART-014, ART-015, ART-016, ART-017, ART-018, ART-019, ART-020, ART-021, ART-022, ART-023, ART-024, ART-025, ART-026, ART-027, ART-028, ART-029, ART-030, REF-001, REF-002, REF-003, REF-004, REF-005, REF-006, REF-007, REF-008, REF-009, REF-010, REF-011, REF-012, REF-013, REF-014, REF-015, REF-016, REF-017, REF-018, REF-019, REF-020, REF-021, REF-022, REF-023, REF-024, REF-025, REF-026, REF-027, REF-028, REF-029, REF-030, REF-031, REF-032, REF-033, REF-034, REF-035, REF-036, REF-037, REF-038, REF-039, REF-040, REF-041, REF-042, REF-043, REF-044, REF-045, REF-046, REF-047, REF-048, REF-049, REF-050, REF-051, REF-052, REF-053, REF-054, REF-055, REF-056, REF-057, ART-031, REF-058, ART-032, REF-059, REF-060, REF-061, REF-062, ART-033, REF-063, REF-064, REF-065, REF-066, ART-034, REF-067, REF-068, REF-069, ART-035, REF-070, REF-071, REF-072, REF-073, REF-074, REF-075, REF-076, REF-077, REF-078, ART-036, REF-079, REF-080, REF-081, REF-082, ART-037, REF-083, REF-084, REF-085, REF-086, ART-038, REF-087, REF-088, REF-089, REF-090, REF-091, ART-039, REF-092, REF-093, REF-094, REF-095, ART-040, REF-096, REF-097, REF-098, REF-099, REF-100, REF-101, REF-102, REF-103, REF-104, REF-105, REF-106, REF-107, ART-041, REF-108, REF-109, REF-110, REF-111, REF-112, ART-042, REF-113, REF-114, REF-115, REF-116, ART-043, REF-117, REF-118, REF-119, ART-044, REF-120, REF-121, REF-122, REF-123, REF-124, REF-125, REF-126, REF-127, REF-128, REF-129, REF-130, REF-131, REF-132, ART-045, REF-133, REF-134, REF-135, REF-136, REF-137, REF-138, REF-139, REF-140, REF-141, REF-142, REF-143, REF-144, REF-145, REF-146, REF-147, REF-148, REF-149, REF-150, REF-151, REF-152, REF-153, ART-046, REF-154, REF-155, REF-156, REF-157, REF-158, REF-159, REF-160, REF-161, ART-047, REF-162, REF-163, REF-164, REF-165, REF-166, REF-167, ART-048, REF-168, REF-169, REF-170, REF-171, REF-172, REF-173, REF-174, ART-049, REF-175, REF-176, REF-177, REF-178, REF-179, REF-180, REF-181, REF-182, REF-183, REF-184, REF-185, REF-186, REF-187, REF-188, REF-189, REF-190, REF-191, ART-050, REF-192, REF-193, REF-194, REF-195, REF-196, REF-197, ART-051, REF-198, REF-199, REF-200, REF-201, ART-052, REF-202, REF-203, REF-204, REF-205, REF-206, ART-053, REF-207, REF-208, REF-209, REF-210, REF-211, REF-212, REF-213, REF-214, ART-054, REF-215, REF-216, REF-217, REF-218, REF-219, ART-055, REF-220, REF-221, REF-222, REF-223, REF-224, ART-056, REF-225, REF-226, ART-057, REF-227, REF-228, REF-229, ART-058, REF-230, REF-231, REF-232, REF-233, ART-059, REF-234, REF-235, REF-236, REF-237, REF-238, REF-239, REF-240, ART-060, REF-241, REF-242, REF-243, REF-244, REF-245, REF-246, REF-247, ART-061, REF-248, REF-249, REF-250, REF-251, ART-062, REF-252, REF-253, REF-254, REF-255, ART-063, REF-256, REF-257, REF-258, REF-259, ART-064, REF-260, REF-261, REF-262, REF-263, REF-264, ART-065, REF-265, REF-266, REF-267, REF-268, REF-269, ART-066, REF-270, REF-271, REF-272, REF-273, REF-274, REF-275, ART-067, REF-276, REF-277, REF-278, REF-279, ART-068, REF-280, REF-281, REF-282, REF-283, ART-069, REF-284, REF-285, REF-286, REF-287, REF-288, REF-289, ART-070, REF-290, REF-291, REF-292, REF-293, ART-071, REF-294, REF-295, REF-296, REF-297, REF-298, ART-072, REF-299, REF-300, REF-301, REF-302, REF-303, ART-073, REF-304, REF-305, REF-306]
+source_ids: [ART-001, ART-002, ART-003, ART-004, ART-005, ART-006, ART-007, ART-008, ART-009, ART-010, ART-011, ART-012, ART-013, ART-014, ART-015, ART-016, ART-017, ART-018, ART-019, ART-020, ART-021, ART-022, ART-023, ART-024, ART-025, ART-026, ART-027, ART-028, ART-029, ART-030, REF-001, REF-002, REF-003, REF-004, REF-005, REF-006, REF-007, REF-008, REF-009, REF-010, REF-011, REF-012, REF-013, REF-014, REF-015, REF-016, REF-017, REF-018, REF-019, REF-020, REF-021, REF-022, REF-023, REF-024, REF-025, REF-026, REF-027, REF-028, REF-029, REF-030, REF-031, REF-032, REF-033, REF-034, REF-035, REF-036, REF-037, REF-038, REF-039, REF-040, REF-041, REF-042, REF-043, REF-044, REF-045, REF-046, REF-047, REF-048, REF-049, REF-050, REF-051, REF-052, REF-053, REF-054, REF-055, REF-056, REF-057, ART-031, REF-058, ART-032, REF-059, REF-060, REF-061, REF-062, ART-033, REF-063, REF-064, REF-065, REF-066, ART-034, REF-067, REF-068, REF-069, ART-035, REF-070, REF-071, REF-072, REF-073, REF-074, REF-075, REF-076, REF-077, REF-078, ART-036, REF-079, REF-080, REF-081, REF-082, ART-037, REF-083, REF-084, REF-085, REF-086, ART-038, REF-087, REF-088, REF-089, REF-090, REF-091, ART-039, REF-092, REF-093, REF-094, REF-095, ART-040, REF-096, REF-097, REF-098, REF-099, REF-100, REF-101, REF-102, REF-103, REF-104, REF-105, REF-106, REF-107, ART-041, REF-108, REF-109, REF-110, REF-111, REF-112, ART-042, REF-113, REF-114, REF-115, REF-116, ART-043, REF-117, REF-118, REF-119, ART-044, REF-120, REF-121, REF-122, REF-123, REF-124, REF-125, REF-126, REF-127, REF-128, REF-129, REF-130, REF-131, REF-132, ART-045, REF-133, REF-134, REF-135, REF-136, REF-137, REF-138, REF-139, REF-140, REF-141, REF-142, REF-143, REF-144, REF-145, REF-146, REF-147, REF-148, REF-149, REF-150, REF-151, REF-152, REF-153, ART-046, REF-154, REF-155, REF-156, REF-157, REF-158, REF-159, REF-160, REF-161, ART-047, REF-162, REF-163, REF-164, REF-165, REF-166, REF-167, ART-048, REF-168, REF-169, REF-170, REF-171, REF-172, REF-173, REF-174, ART-049, REF-175, REF-176, REF-177, REF-178, REF-179, REF-180, REF-181, REF-182, REF-183, REF-184, REF-185, REF-186, REF-187, REF-188, REF-189, REF-190, REF-191, ART-050, REF-192, REF-193, REF-194, REF-195, REF-196, REF-197, ART-051, REF-198, REF-199, REF-200, REF-201, ART-052, REF-202, REF-203, REF-204, REF-205, REF-206, ART-053, REF-207, REF-208, REF-209, REF-210, REF-211, REF-212, REF-213, REF-214, ART-054, REF-215, REF-216, REF-217, REF-218, REF-219, ART-055, REF-220, REF-221, REF-222, REF-223, REF-224, ART-056, REF-225, REF-226, ART-057, REF-227, REF-228, REF-229, ART-058, REF-230, REF-231, REF-232, REF-233, ART-059, REF-234, REF-235, REF-236, REF-237, REF-238, REF-239, REF-240, ART-060, REF-241, REF-242, REF-243, REF-244, REF-245, REF-246, REF-247, ART-061, REF-248, REF-249, REF-250, REF-251, ART-062, REF-252, REF-253, REF-254, REF-255, ART-063, REF-256, REF-257, REF-258, REF-259, ART-064, REF-260, REF-261, REF-262, REF-263, REF-264, ART-065, REF-265, REF-266, REF-267, REF-268, REF-269, ART-066, REF-270, REF-271, REF-272, REF-273, REF-274, REF-275, ART-067, REF-276, REF-277, REF-278, REF-279, ART-068, REF-280, REF-281, REF-282, REF-283, ART-069, REF-284, REF-285, REF-286, REF-287, REF-288, REF-289, ART-070, REF-290, REF-291, REF-292, REF-293, ART-071, REF-294, REF-295, REF-296, REF-297, REF-298, ART-072, REF-299, REF-300, REF-301, REF-302, REF-303, ART-073, REF-304, REF-305, REF-306, ART-074, REF-307, REF-308, REF-309, REF-310, REF-311]
 tags: [knowledge, reading-guide, sources]
 ---
 
@@ -3472,6 +3472,60 @@ tags: [knowledge, reading-guide, sources]
 - **何が書かれているか**: 権限・役割・動的さの 3 因子で 12 のトポロジーを作り、難度の違う 8 つの設計課題で各 5 回、計 520 回流した実験です。採点は 3 系統のモデルによる 12 次元の評価です。最上位は**集中した権限を持ち、構造として敵対的な批評を置いた構成**で、次点が**別系統のモデルによる相互レビュー**。並列に作らせて後からマージする形は最下位でした。著者は、判定者どうしの食い違いが大きいことと、**トポロジーの違いが説明する分散は小さく、残りの大半が課題の難度と実行ごとの揺らぎであること**も書いています。
 - **得られる示唆**: 表面上は `REF-304` と逆ですが、上位に来た 2 つの共通点は**権限の有無ではなく判定の独立性**です。この読み方は、評価役のモデルが自分の出力に高い点を付けるという測定（`REF-094`）と整合します。順位表を「この形が良い」と読まず「何が効いているか」で読む、という扱いにしました。もう 1 つの収穫は、**構成を変えて測るなら実行ごとの揺らぎと区別できる回数が要る**という但し書きです。限界は、査読前であることと、判定がモデルによるものであること。順位も点数も手引きへ移していません。
 - **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/agent-team-authority/README.md](../foundation/agent-team-authority/README.md)（未検証）。
+
+### ART-074 社内にローカル LLM を置き、社外からも使えるように開いた記録
+
+- **URL**: <https://zenn.dev/genda_jp/articles/fbf3d38427d8cc>
+- **記事種別**: 社内導入の実践記録（2026-12-24 公開、本文確認済み）
+- **現在の扱い**: `reference`（確認日 2026-12-25。入口として保持）
+- **何が書かれているか**: 統合メモリを積んだミニ PC 1 台に Linux を入れ、推論基盤と量子化した重み、ブラウザの画面を載せて、開発チームが設計書を手元のモデルと複数のクラウドのモデルに分析させて比べた記録です。当初の GPU 推論が環境側の不具合で動かず、別のバックエンドへ切り替えた経緯が具体的に書かれています。**オフィス外のメンバーも使えるように、中継する方式で公開し、認証基盤と会社の ID 基盤の SSO で保護する**構成を採ったことも書かれています。速度・費用・精度の実測や対照はなく、評価は定性的なものです。
+- **得られる示唆**: 価値は構成そのものより、**実際に選ばれる製品の組み合わせ**が具体的に分かることでした。そこから「前段に認証を置いた」が 2 つの別々の条件（前段を迂回できないこと、後ろ側がトークンを検証できること）に分かれると問えるようになり、手元のモデルを開く構成ではこの 2 つ目が成立しないことが `REF-083`・`REF-308` から分かりました。**代表にはしていません。** 採否を決める 3 点（迂回の経路、トークンの検証、管理者の範囲）がすべて記事の外にあるためです。記事の本文には、オリジンへの直接到達を塞いだか、トークンをどこで検証しているか、画面の管理者を誰が持つかは書かれていません。機材・モデル・設定値は手引きへ移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/local-model-serving-access/README.md](../foundation/local-model-serving-access/README.md)（未検証）。
+
+### REF-307 前段を通ったことは、後ろ側が確かめて初めて事実になる
+
+- **URL**: <https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/>
+- **記事種別**: 提供元の公式資料（公開日の表示なし。2026-12-25 に確認）
+- **現在の扱い**: `reference`（確認日 2026-12-25。前段方式の一般形の一次情報）
+- **何が書かれているか**: 認証基盤を通ったリクエストには署名付きのトークンが専用のヘッダで付き、**後ろ側はそれを公開鍵で検証して、認証基盤から来たものであって第三者が騙ったものでないことを確かめるべき**だと書かれています。検証する項目は署名、発行者、宛先（アプリごとの識別子）、有効期限、開始時刻。クッキーではなくヘッダを検証するよう勧めており、理由はクッキーが必ず渡るとは限らないためです。
+- **得られる示唆**: 既に登録してある別の提供元の記述（`REF-150`）と**同じ向きが、別の製品系統でも書かれている**ことの確認です。1 社の作法ではなく、認証を手前へ出す構成の一般形として扱えます。そのうえで重要なのは、この記述が**後ろ側に検証処理を足せる前提**で書かれていることでした。足せない相手（出来合いの常駐プロセス）では実行できず、そこが `REF-308` と繋がります。検証を怠った場合に何が起きるかは、このページには書かれていません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/local-model-serving-access/README.md](../foundation/local-model-serving-access/README.md)、[../foundation/internal-service-access/README.md](../foundation/internal-service-access/README.md)（いずれも未検証）。
+
+### REF-308 提供元が挙げる対策が、検証ではなく「届かせないこと」になっている
+
+- **URL**: <https://docs.openwebui.com/features/authentication-access/auth/sso/>
+- **記事種別**: 提供元の公式資料（公開日の表示なし。2026-12-25 に確認）
+- **現在の扱い**: `reference`（確認日 2026-12-25。この領域で最も直接の一次情報）
+- **何が書かれているか**: モデルの画面を前段の認証基盤と繋ぐ方式として、利用者のアドレス・名前・所属・役割を**ヘッダで受け取って信じる**設定が用意されています。公式は「設定を誤ると、誰にでもなりすまして認証されうる」と警告し、役割のヘッダについては「信頼した前段だけがこのヘッダを設定できるようにしなければならない」と書いています。そのうえで挙げている保護策が、**ポートを直接開けないこと**と、**束縛先をループバックに限ること**です。
+- **得られる示唆**: ここがこの入力で最も重要な発見でした。`REF-307` が示す一般解（後ろ側で署名付きトークンを検証する）は、**この相手では実行できません**。提供元自身が対策として挙げているのが検証ではなく到達経路の遮断であることが、その裏付けになっています。結果として、手元のモデルを開く構成では「前段を迂回できないこと」が唯一の強制層になります。これは既存の [internal-service-access](../foundation/internal-service-access/README.md) の一般化（手前に寄せても検証は残る）の適用範囲を狭める訂正にもなりました。設定名と既定値は手引きへ移していません。限界は、1 つの製品の記述であることと、公開日が表示されず改定の履歴を追えないことです。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/local-model-serving-access/README.md](../foundation/local-model-serving-access/README.md)、[../foundation/internal-service-access/README.md](../foundation/internal-service-access/README.md)（いずれも未検証）。
+
+### REF-309 入口になったのは会話ではなく、画面から足せるサーバ側の処理
+
+- **URL**: <https://www.sysdig.com/blog/attacker-exploits-misconfigured-ai-tool-to-run-ai-generated-payload>
+- **記事種別**: 調査組織の事例報告（2025-06-02 公開）
+- **現在の扱い**: `reference`（確認日 2026-12-25。想定ではなく実際に起きた経路）
+- **何が書かれているか**: 認証が無いままインターネットへ公開され、管理者権限が有効だったモデルの画面に対し、**拡張の仕組み（サーバ側で動くスクリプトを足せる機能）**を使って侵入された事例の分析です。入れられた処理は、常駐化、外部との通信、計算資源の持ち出し、検出の回避までを含んでいました。公開されている実機の台数も走査サービスの値として挙げられています。
+- **得られる示唆**: モデルの画面を人に開くとき、**管理者は「会話を読める人」ではなく「その機械でコードを動かせる人」**である、という読み替えがここから出ます。資料を外へ出さないために手元へ置いた機械であればなおさらで、開く相手を決める線が変わります。限界は、1 件の事例で対照が無いこと、公開から時間が経っていて版も変わっていることです。採ったのは侵入の入口が拡張の仕組みだったことと、公開かつ管理者権限が有効という条件の 2 点だけで、台数は移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/local-model-serving-access/README.md](../foundation/local-model-serving-access/README.md)（未検証）。
+
+### REF-310 認証の手前で答えてしまう口が、版によっては残っている
+
+- **URL**: <https://github.com/open-webui/open-webui/security/advisories/GHSA-65pg-qhhw-mxwg>
+- **記事種別**: 提供元の脆弱性情報（CVE-2026-45397。2026-05-10 公開、2026-05-14 査読。深刻度は Moderate、CVSSv3.1 で 5.3）
+- **現在の扱い**: `reference`（確認日 2026-12-25。版を上げる根拠）
+- **何が書かれているか**: 特定の版より前のモデルの画面に、**認証の情報を一切付けずに取得できる設定の開示**がある、という報告です。読めるのは検索拡張の構成（埋め込みの種類、分割の設定、テンプレート、並べ替えのモデル）で、修正された版が特定されています。
+- **得られる示唆**: 「ログイン画面が出る＝中が守られている」ではない、という 1 点です。前段に認証を置いても、後ろ側の版が古ければ、前段を通った人や構内から届く人に対して余分に答えます。既に登録してある推論基盤側の脆弱性（`REF-106`）と合わせると、**開いたかどうかとは別に、版の更新が運用の一部**になります。限界は 1 件の報告であること、深刻度が中であること、漏れるのが設定であって資料そのものではないことです。深刻度の数値は手引きへ移していません。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/local-model-serving-access/README.md](../foundation/local-model-serving-access/README.md)（未検証）。
+
+### REF-311 中継する方式は、公開の経路を持たないまま到達させる
+
+- **URL**: <https://developers.cloudflare.com/fundamentals/security/protect-your-origin-server/>
+- **記事種別**: 提供元の公式資料（公開日の表示なし。2026-12-25 に確認）
+- **現在の扱い**: `reference`（確認日 2026-12-25。到達経路側の一次情報）
+- **何が書かれているか**: 元のサーバーを守る方法を、DNS・アプリケーション・トランスポート・ネットワークの層ごとに並べたページです。中継する方式（トンネル）については、**公開の経路を持たないまま接続する**と明記されています。アプリケーションの層にはヘッダの検証とトークンの検証が挙がっています。
+- **得られる示唆**: 「前段を迂回できないこと」を作る側の一次情報として使いました。**ただしこのページの動機は負荷と到達性**（リクエストが多すぎると遅くなる、費用がかさむ、落ちる）で、認証の迂回について書いているわけではありません。そのため採ったのは「中継する方式は公開の経路を持たずに到達させる」という 1 点だけで、「だから迂回できない」とは読んでいません。実際に塞がっているかは、同じ機械・同じ構内・コンテナの公開ポートを自分で数えて確かめます。
+- **採用・実験の裏付け**: 該当なし（`reference` のため）。反映先は [../foundation/local-model-serving-access/README.md](../foundation/local-model-serving-access/README.md)（未検証）。
 
 ---
 

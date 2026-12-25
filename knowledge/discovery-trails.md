@@ -753,6 +753,17 @@ tags: [knowledge, sources, discovery]
   - REF-305 Capable language models can outgrow the benefits of collaboration <https://www.nature.com/articles/s42256-026-01268-y>（`reference`）
   - REF-306 LLM Consortium for Software Design Refinement: A Controlled Experiment on Multi-Agent Collaboration Topologies <https://arxiv.org/abs/2606.01490>（`reference`）
 
+### ART-074 社内でローカルLLMを構築して使ってみた話
+
+- 共有した URL: <https://zenn.dev/genda_jp/articles/fbf3d38427d8cc>
+- 見つけて使った資料:
+  - REF-083 FAQ (Ollama) <https://docs.ollama.com/faq>（`reference`）
+  - REF-307 Validate JWTs (Cloudflare Access) <https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/>（`reference`）
+  - REF-308 SSO with trusted header authentication (Open WebUI) <https://docs.openwebui.com/features/authentication-access/auth/sso/>（`reference`）
+  - REF-309 Attacker exploits misconfigured AI tool to run AI-generated payload <https://www.sysdig.com/blog/attacker-exploits-misconfigured-ai-tool-to-run-ai-generated-payload>（`reference`）
+  - REF-310 Open WebUI: Unauthenticated RAG Configuration Disclosure (CVE-2026-45397) <https://github.com/open-webui/open-webui/security/advisories/GHSA-65pg-qhhw-mxwg>（`reference`）
+  - REF-311 Protect your origin server (Cloudflare) <https://developers.cloudflare.com/fundamentals/security/protect-your-origin-server/>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>

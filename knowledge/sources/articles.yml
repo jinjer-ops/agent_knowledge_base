@@ -1160,9 +1160,9 @@ sources:
     topics: [local_models, context, tooling]
     status: reference
     intake: found
-    found_via: [ART-005, ART-009, ART-037]
+    found_via: [ART-005, ART-009, ART-037, ART-074]
     use_when: "手元で動かすモデルの文脈長の既定値と設定経路を、提供元の記述で確かめる時"
-    derived: [foundation/local-model-boundary/README.md, foundation/review-design/README.md, knowledge/reading-guide.md]
+    derived: [foundation/local-model-boundary/README.md, foundation/local-model-serving-access/README.md, foundation/review-design/README.md, knowledge/reading-guide.md]
   - id: REF-084
     title: Chat history and embedding truncation happens silently with no user-visible indication (ollama/ollama)
     url: https://github.com/ollama/ollama/issues/14259
@@ -3717,3 +3717,62 @@ sources:
     found_via: [ART-073]
     use_when: "どの構成が良いかを比べた報告を読む時、順位よりも何が効いているか（権限か、判定の独立性か）を切り分ける時"
     derived: [foundation/agent-team-authority/README.md, knowledge/reading-guide.md]
+  - id: ART-074
+    title: 社内でローカルLLMを構築して使ってみた話
+    url: https://zenn.dev/genda_jp/articles/fbf3d38427d8cc
+    published_at: 2026-12-24
+    topics: [local_models, data_boundary, security, authentication, tooling]
+    status: reference
+    intake: shared
+    use_when: "手元・社内に置いたモデルを他の人にも使わせる構成の入口（迂回経路・トークンの検証・管理者の範囲は提供元の記述で確かめる）"
+    derived: [foundation/local-model-serving-access/README.md, knowledge/reading-guide.md]
+  - id: REF-307
+    title: Validate JWTs (Cloudflare Access)
+    url: https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/
+    published_at: null
+    topics: [authentication, reverse_proxy, security, verification]
+    status: reference
+    intake: found
+    found_via: [ART-074]
+    use_when: "認証を手前の層へ出した構成で、後ろ側が何を検証すべきか（署名・発行者・宛先・有効期限）を提供元の記述で確かめる時"
+    derived: [foundation/internal-service-access/README.md, foundation/local-model-serving-access/README.md, knowledge/reading-guide.md]
+  - id: REF-308
+    title: SSO with trusted header authentication (Open WebUI)
+    url: https://docs.openwebui.com/features/authentication-access/auth/sso/
+    published_at: null
+    topics: [authentication, reverse_proxy, local_models, security]
+    status: reference
+    intake: found
+    found_via: [ART-074]
+    use_when: "前段の認証基盤と繋ぐ方式が「署名の無いヘッダを信じる」型かどうかと、提供元が挙げる対策（ポートを開けない・ループバック束縛）を確かめる時"
+    derived: [foundation/internal-service-access/README.md, foundation/local-model-serving-access/README.md, knowledge/reading-guide.md]
+  - id: REF-309
+    title: Attacker exploits misconfigured AI tool to run AI-generated payload
+    url: https://www.sysdig.com/blog/attacker-exploits-misconfigured-ai-tool-to-run-ai-generated-payload
+    published_at: 2025-06-02
+    topics: [local_models, security, data_boundary, incident]
+    status: reference
+    intake: found
+    found_via: [ART-074]
+    use_when: "モデルの画面を人に開く時、管理者の役割がサーバ側のコード実行に等しいことを実例で確かめる時"
+    derived: [foundation/local-model-serving-access/README.md, knowledge/reading-guide.md]
+  - id: REF-310
+    title: "Open WebUI: Unauthenticated RAG Configuration Disclosure (CVE-2026-45397)"
+    url: https://github.com/open-webui/open-webui/security/advisories/GHSA-65pg-qhhw-mxwg
+    published_at: 2026-05-10
+    topics: [local_models, security, verification]
+    status: reference
+    intake: found
+    found_via: [ART-074]
+    use_when: "前段に認証を置いた後も、後ろ側が認証の手前で応答する口を持っていないか（版が修正済みか）を確かめる時"
+    derived: [foundation/local-model-serving-access/README.md, knowledge/reading-guide.md]
+  - id: REF-311
+    title: Protect your origin server (Cloudflare)
+    url: https://developers.cloudflare.com/fundamentals/security/protect-your-origin-server/
+    published_at: null
+    topics: [security, reverse_proxy, authentication, tooling]
+    status: reference
+    intake: found
+    found_via: [ART-074]
+    use_when: "中継する方式が公開の経路を持たずに到達させる仕組みであることと、守り方が層に分かれることを提供元の記述で確かめる時"
+    derived: [foundation/local-model-serving-access/README.md, knowledge/reading-guide.md]
