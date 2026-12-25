@@ -764,6 +764,17 @@ tags: [knowledge, sources, discovery]
   - REF-310 Open WebUI: Unauthenticated RAG Configuration Disclosure (CVE-2026-45397) <https://github.com/open-webui/open-webui/security/advisories/GHSA-65pg-qhhw-mxwg>（`reference`）
   - REF-311 Protect your origin server (Cloudflare) <https://developers.cloudflare.com/fundamentals/security/protect-your-origin-server/>（`reference`）
 
+### ART-075 AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計
+
+- 共有した URL: <https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc>
+- 見つけて使った資料:
+  - REF-067 Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models <https://arxiv.org/abs/2510.04618>（`reference`）
+  - REF-162 Rules — Antigravity docs <https://antigravity.google/docs/rules/>（`reference`）
+  - REF-267 Prompt Design at Scale: How Format, Instruction Count, and Context Length Shape Instruction Adherence and Hallucination in Large Language Models <https://arxiv.org/abs/2607.19257>（`reference`）
+  - REF-312 Why Does CLAUDE.md Keep Growing? Catastrophic Remembering in Agentic Coding <https://arxiv.org/abs/2608.11095>（`reference`）
+  - REF-313 Guardrails Beat Guidance: A Large-Scale Study of Rules, Skills, and Persistent Configuration for Coding Agents <https://arxiv.org/abs/2604.11088>（`reference`）
+  - REF-314 When Retrieval Fails Before It Begins: Structurally Indirect Prerequisite Eviction as a Retention Failure in Agentic Memory <https://arxiv.org/abs/2608.20400>（`reference`）
+
 ### REF-001 How Claude remembers your project
 
 - 共有した URL: <https://code.claude.com/docs/en/memory>
