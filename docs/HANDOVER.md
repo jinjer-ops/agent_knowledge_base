@@ -19,7 +19,7 @@ Acceptance criteria: a new reader can identify the three areas from the README, 
 
 ## Current state — 2026-12-25
 
-Sources: 385 records in `knowledge/sources/articles.yml`, made up of 74 article records (`ART-001`–`ART-074`) and 311 official or reference records (`REF-001`–`REF-311`). Current status split: 8 `adopted`, 377 `reference`, 0 `experiment`.
+Sources: 389 records in `knowledge/sources/articles.yml`, made up of 75 article records (`ART-001`–`ART-075`) and 314 official or reference records (`REF-001`–`REF-314`). Current status split: 8 `adopted`, 381 `reference`, 0 `experiment`.
 
 Human entry point: `knowledge/reading-guide.md` holds one Japanese card per source, 385 cards in total, covering what each URL says, what it implies here, its current status, and the evidence that supports that status. `ART-013` is adopted only for the general automation-safety principle in `foundation/README.md`; its reported figures are not treated as local verification, and a re-check on 2026-10-06 found the article is member-gated past the second page, so the card records that the earlier full read could not be repeated and that the judgement now rests on the primary sources `REF-049`–`REF-057`. A later page of that article carries its own URL; it is covered by the same `ART-013` card rather than a second source record, since one article gets one ID.
 
